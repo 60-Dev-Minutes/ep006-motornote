@@ -16,3 +16,5 @@
    (198 frames per 2 s window).
 9. Rights: the card permits research and education; upstream HF source states no licence; YouTube audio belongs to uploaders.
    Local private research only. No audio or weights are redistributed. This blocks shipping weights in a product for now.
+
+Update, 30 December 2026: the owner chose to share the app, models included, for non-commercial use. The rights gaps in item 9 remain; see `app/www/NOTICE.txt`.

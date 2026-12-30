@@ -2,7 +2,7 @@
 Records up to 30 s, compares the sound with the v2 classifier on the device, and keeps recordings locally with playback,
 vehicle details, the mechanic's finding, sharing and deletion. Same code in the browser and in the Android APK. The APK has no INTERNET permission.
 
-Model weights are **not in Git** (source audio rights are unclear), so a fresh clone needs them rebuilt from the repo root:
+Model weights are **not in this branch** (source audio rights are unclear), so a fresh clone needs them rebuilt from the repo root:
 ```sh
 python gate.py ds            # engine-presence gate; needs ESC-50 and LibriSpeech dev-clean under external/
 python external_data.py; python v2.py train mix-band-ds   # needs Zenodo 18777405 under external/garage
@@ -29,6 +29,7 @@ On validation phone recordings, 3 of 12 healthy were shown as misfire. The gate 
 Real phones beside mechanic-confirmed cars are still untested.
 
 ## Status against the research spec
-This is an experimental build made at the owner's request while the spec's data-rights gate is still open. Do not distribute the APK or host the
-model publicly until rights are settled: HF source has no licence, YouTube audio belongs to uploaders, ESC-50 (gate) is non-commercial.
+The owner chose on 30 December 2026 to share version 0.1 for non-commercial research and education: [download the APK](https://github.com/60-Dev-Minutes/ep006-motornote/raw/apk/MotorNote-0.1.apk) (Android 10+, `apk` branch).
+The spec's data-rights gate is still open: HF source has no licence, YouTube audio belongs to uploaders, ESC-50 (gate) is non-commercial. Credits are in
+`www/NOTICE.txt`. Do not use the app or its models commercially.
 It is a web/WebView app, not the Kotlin Multiplatform app the spec describes, whose source was not supplied.
