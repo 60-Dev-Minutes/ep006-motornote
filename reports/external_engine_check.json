@@ -1,0 +1,371 @@
+{
+ "note": "App rule on the 40 ESC-50 'engine' clips (Freesound; outside the classifier's data; engine health unknown).\nClips are under 6 s, so the app's length rule is ignored. Gate folds 1-3 were gate training data; classifier never saw any of them.",
+ "counts": {
+  "unclear": 11,
+  "healthy": 4,
+  "engine_knock": 21,
+  "no_engine": 4
+ },
+ "clips": [
+  {
+   "file": "1-18527-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.125,
+    0.585,
+    0.29
+   ]
+  },
+  {
+   "file": "1-18527-B-44.wav",
+   "verdict": "healthy",
+   "p": [
+    0.61,
+    0.373,
+    0.018
+   ]
+  },
+  {
+   "file": "1-22882-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.011,
+    0.989,
+    0.0
+   ]
+  },
+  {
+   "file": "1-50454-A-44.wav",
+   "verdict": "no_engine",
+   "p": [
+    0.474,
+    0.525,
+    0.0
+   ]
+  },
+  {
+   "file": "1-50455-A-44.wav",
+   "verdict": "no_engine",
+   "p": [
+    0.435,
+    0.565,
+    0.0
+   ]
+  },
+  {
+   "file": "1-50661-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.479,
+    0.442,
+    0.079
+   ]
+  },
+  {
+   "file": "1-61261-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.254,
+    0.662,
+    0.084
+   ]
+  },
+  {
+   "file": "1-62565-A-44.wav",
+   "verdict": "healthy",
+   "p": [
+    0.675,
+    0.289,
+    0.036
+   ]
+  },
+  {
+   "file": "2-106014-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.469,
+    0.53,
+    0.001
+   ]
+  },
+  {
+   "file": "2-106015-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.045,
+    0.955,
+    0.0
+   ]
+  },
+  {
+   "file": "2-106015-B-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.161,
+    0.838,
+    0.001
+   ]
+  },
+  {
+   "file": "2-106486-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.125,
+    0.791,
+    0.084
+   ]
+  },
+  {
+   "file": "2-106487-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.249,
+    0.457,
+    0.294
+   ]
+  },
+  {
+   "file": "2-107228-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.042,
+    0.958,
+    0.0
+   ]
+  },
+  {
+   "file": "2-107228-B-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.111,
+    0.889,
+    0.0
+   ]
+  },
+  {
+   "file": "2-78651-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.026,
+    0.974,
+    0.0
+   ]
+  },
+  {
+   "file": "3-115382-A-44.wav",
+   "verdict": "healthy",
+   "p": [
+    0.694,
+    0.306,
+    0.0
+   ]
+  },
+  {
+   "file": "3-119455-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.005,
+    0.994,
+    0.001
+   ]
+  },
+  {
+   "file": "3-128160-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.04,
+    0.958,
+    0.002
+   ]
+  },
+  {
+   "file": "3-141240-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.597,
+    0.22,
+    0.183
+   ]
+  },
+  {
+   "file": "3-141240-B-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.514,
+    0.318,
+    0.167
+   ]
+  },
+  {
+   "file": "3-146186-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.01,
+    0.601,
+    0.389
+   ]
+  },
+  {
+   "file": "3-154758-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.029,
+    0.847,
+    0.124
+   ]
+  },
+  {
+   "file": "3-259622-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.141,
+    0.855,
+    0.003
+   ]
+  },
+  {
+   "file": "4-171652-A-44.wav",
+   "verdict": "no_engine",
+   "p": [
+    0.105,
+    0.895,
+    0.0
+   ]
+  },
+  {
+   "file": "4-186935-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.282,
+    0.717,
+    0.0
+   ]
+  },
+  {
+   "file": "4-186936-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.119,
+    0.869,
+    0.013
+   ]
+  },
+  {
+   "file": "4-186938-A-44.wav",
+   "verdict": "no_engine",
+   "p": [
+    0.529,
+    0.455,
+    0.016
+   ]
+  },
+  {
+   "file": "4-186940-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.444,
+    0.542,
+    0.013
+   ]
+  },
+  {
+   "file": "4-186962-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.005,
+    0.995,
+    0.0
+   ]
+  },
+  {
+   "file": "4-195451-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.007,
+    0.993,
+    0.0
+   ]
+  },
+  {
+   "file": "4-201988-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.415,
+    0.54,
+    0.045
+   ]
+  },
+  {
+   "file": "5-209992-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.516,
+    0.238,
+    0.246
+   ]
+  },
+  {
+   "file": "5-209992-B-44.wav",
+   "verdict": "healthy",
+   "p": [
+    0.626,
+    0.374,
+    0.0
+   ]
+  },
+  {
+   "file": "5-232272-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.222,
+    0.351,
+    0.427
+   ]
+  },
+  {
+   "file": "5-235507-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.013,
+    0.983,
+    0.005
+   ]
+  },
+  {
+   "file": "5-240671-A-44.wav",
+   "verdict": "unclear",
+   "p": [
+    0.547,
+    0.278,
+    0.175
+   ]
+  },
+  {
+   "file": "5-243773-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.04,
+    0.955,
+    0.005
+   ]
+  },
+  {
+   "file": "5-243773-B-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.058,
+    0.734,
+    0.208
+   ]
+  },
+  {
+   "file": "5-243783-A-44.wav",
+   "verdict": "engine_knock",
+   "p": [
+    0.084,
+    0.877,
+    0.039
+   ]
+  }
+ ]
+}

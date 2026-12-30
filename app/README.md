@@ -21,6 +21,7 @@ Too short (<6 s), too quiet or overloaded -> no engine heard (gate) -> muffled a
 | Fault-tagged validation clips shown as healthy | 0/59 |
 | Healthy phone recordings (validation, n=12) | 5 healthy, **4 wrongly "misfire"**, 3 no result |
 | Misfire phone recordings (validation, n=16) | 13 misfire, 3 no result |
+| 40 outside engine clips (ESC-50, condition unknown; `external_engine_check.py`) | **21 "knock"**, 4 healthy, 11 unclear, 4 no engine |
 | All 111 validation clips | 51 right, 7 wrong, 53 no result (36 of those are Revix street clips) |
 | JavaScript vs Python probabilities, 24 vectors | max error 1.2e-6, labels identical |
 

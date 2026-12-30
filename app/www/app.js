@@ -4,7 +4,7 @@ const $ = id => document.getElementById(id), MAX = 30 * SR;
 const NAMES = { healthy: "Healthy", engine_knock: "Knock", misfire: "Misfire" };
 const COPY = {
   healthy: ["No knock or misfire heard", "This sounds closest to recordings labelled healthy. That does not rule out a fault."],
-  engine_knock: ["Sounds like engine knock", "This is close to recordings labelled as knock. Play it to a mechanic. Diesel clatter and injector ticking can sound similar."],
+  engine_knock: ["Sounds like engine knock", "This is close to recordings labelled as knock, but false alarms are likely: 21 of 40 ordinary engine recordings in our check also got this result. Diesels and older engines can sound similar. Ask a mechanic if it repeats."],
   misfire: ["Sounds like a misfire", "This is close to recordings labelled as misfire, but false alarms are common: 4 of 12 healthy engines in our phone-recording check also got this result. Record again, and ask a mechanic if it repeats."],
   short: ["Recording too short", "Record at least 6 seconds of steady engine sound."],
   quiet: ["Recording too quiet", "Move closer to the engine and try again."],
