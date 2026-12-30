@@ -1,0 +1,103 @@
+{
+ "baseline": {
+  "balanced_accuracy": 0.875973345312968,
+  "healthy_false_alert": "3/53",
+  "knock_called_healthy": "6/42",
+  "misfire_called_healthy": "0/16",
+  "ece10": 0.09652028659242226,
+  "log_loss": 0.3941149759885778,
+  "real_test_knock": {
+   "hits": 27,
+   "of": 38,
+   "wilson95": [
+    0.552,
+    0.83
+   ]
+  },
+  "mixed154_macro_f1": 0.7822811403241352,
+  "by_source": {
+   "audioset / engine_knock / engine_knock": 34,
+   "audioset / engine_knock / healthy": 6,
+   "audioset / engine_knock / misfire": 2,
+   "huggingface / healthy / engine_knock": 1,
+   "huggingface / healthy / healthy": 10,
+   "huggingface / healthy / misfire": 1,
+   "huggingface / misfire / engine_knock": 2,
+   "huggingface / misfire / misfire": 14,
+   "revix / healthy / engine_knock": 1,
+   "revix / healthy / healthy": 40
+  }
+ },
+ "candidate": {
+  "balanced_accuracy": 0.9669062593590896,
+  "healthy_false_alert": "4/53",
+  "knock_called_healthy": "1/42",
+  "misfire_called_healthy": "0/16",
+  "ece10": 0.10946365434321617,
+  "log_loss": 0.23436972360003316,
+  "real_test_knock": {
+   "hits": 33,
+   "of": 38,
+   "wilson95": [
+    0.727,
+    0.942
+   ]
+  },
+  "mixed154_macro_f1": 0.864985994397759,
+  "by_source": {
+   "audioset / engine_knock / engine_knock": 41,
+   "audioset / engine_knock / healthy": 1,
+   "huggingface / healthy / engine_knock": 1,
+   "huggingface / healthy / healthy": 10,
+   "huggingface / healthy / misfire": 1,
+   "huggingface / misfire / misfire": 16,
+   "revix / healthy / engine_knock": 2,
+   "revix / healthy / healthy": 39
+  }
+ },
+ "source_only_rule": {
+  "macro_f1": 0.8665377176015475,
+  "by_label": {
+   "healthy": {
+    "precision": 1.0,
+    "recall": 0.7735849056603774,
+    "f1": 0.8723404255319149,
+    "support": 53
+   },
+   "engine_knock": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 42
+   },
+   "misfire": {
+    "precision": 0.5714285714285714,
+    "recall": 1.0,
+    "f1": 0.7272727272727273,
+    "support": 16
+   }
+  },
+  "actual_rows": [
+   [
+    41,
+    0,
+    12
+   ],
+   [
+    0,
+    42,
+    0
+   ],
+   [
+    0,
+    0,
+    16
+   ]
+  ]
+ },
+ "ci95_with_audited_groups": [
+  0.0248,
+  0.1614
+ ],
+ "groups": 95
+}

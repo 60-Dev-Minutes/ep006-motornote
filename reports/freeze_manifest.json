@@ -1,0 +1,57 @@
+{
+ "frozen_at": "2026-12-28T00:20:49+00:00",
+ "baseline": {
+  "run": "B0-s606",
+  "sha256": "2e9a0fb94f84d8716068ae27ee585ef9c5fbd89358738ad2c95447df5ba263b4",
+  "cfg": {
+   "arch": "b0",
+   "aug": false,
+   "synth": 0.0,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "epochs": 40,
+   "patience": 8,
+   "warm_freeze": 0,
+   "cosine": false,
+   "smooth": 0.0,
+   "mixup": 0.0
+  },
+  "validation": 0.8496301084536378
+ },
+ "candidate": {
+  "run": "C-res-s606",
+  "sha256": "4dea65deb3fe98d95dde68442e53558c1cfa1832cb52ae9aed0a2a7fd9c22ee7",
+  "cfg": {
+   "arch": "res",
+   "aug": true,
+   "synth": 0.0,
+   "lr": 0.001,
+   "wd": 0.0001,
+   "epochs": 80,
+   "patience": 16,
+   "warm_freeze": 0,
+   "cosine": false,
+   "smooth": 0.0,
+   "mixup": 0.0
+  },
+  "validation": 0.8946204122674711
+ },
+ "manifest_sha256": "348880708e7aa362a291406c9be74f13fc7fa424c3862a751988e2667d50a9da",
+ "audit_sha256": "086a1953bb1c6f80c85be10a5ae5b0cb9e649fea6a1f7ba2879803b3c7854aeb",
+ "code": {
+  "frontend.py": "9f485e17cc139eefb4b2e76f1e4e753b1266d8041bb71f25402d3b84b7d8bb1d",
+  "models.py": "9b10276a8ca1bb6e08c98374fda929244ab1ab418998b73d53b94526916e8096",
+  "motornote.py": "8d2809a0f276e4d0f3ecab90a8a426cacac283616fdda28c03d5c5a41521c654",
+  "benchmark.py": "f6c2d69f7d667abda8084ffff50cc128893c83c76bcce795c612a7cdd9b8d5fc",
+  "audit_data.py": "d660989533379e7bbff2abf763591fb1e6e8d3d56a4575de93ddc060affeb8dd",
+  "fetch.py": "ffe58ee1759af8ebb1b9e675cbf8cf804703d4bb0089588a4d6a8a20263da0c9"
+ },
+ "labels": [
+  "healthy",
+  "engine_knock",
+  "misfire"
+ ],
+ "preprocessing": "frontend.py; per-model mean/std stored in checkpoint",
+ "aggregation": "mean softmax over 2 s windows, 1 s hop, argmax",
+ "calibration": "none"
+}

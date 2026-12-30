@@ -1,0 +1,122 @@
+{
+ "source only": {
+  "macro_f1": 0.8716302952503209,
+  "by_label": {
+   "healthy": {
+    "precision": 1.0,
+    "recall": 0.782608695652174,
+    "f1": 0.8780487804878049,
+    "support": 46
+   },
+   "engine_knock": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 43
+   },
+   "misfire": {
+    "precision": 0.5833333333333334,
+    "recall": 1.0,
+    "f1": 0.7368421052631579,
+    "support": 14
+   }
+  },
+  "actual_rows": [
+   [
+    36,
+    0,
+    10
+   ],
+   [
+    0,
+    43,
+    0
+   ],
+   [
+    0,
+    0,
+    14
+   ]
+  ]
+ },
+ "duration+original rate": {
+  "macro_f1": 0.8412698412698413,
+  "by_label": {
+   "healthy": {
+    "precision": 0.9473684210526315,
+    "recall": 0.782608695652174,
+    "f1": 0.8571428571428571,
+    "support": 46
+   },
+   "engine_knock": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 43
+   },
+   "misfire": {
+    "precision": 0.5454545454545454,
+    "recall": 0.8571428571428571,
+    "f1": 0.6666666666666666,
+    "support": 14
+   }
+  },
+  "actual_rows": [
+   [
+    36,
+    0,
+    10
+   ],
+   [
+    0,
+    43,
+    0
+   ],
+   [
+    2,
+    0,
+    12
+   ]
+  ]
+ },
+ "all": {
+  "macro_f1": 0.8677248677248678,
+  "by_label": {
+   "healthy": {
+    "precision": 0.9736842105263158,
+    "recall": 0.8043478260869565,
+    "f1": 0.8809523809523809,
+    "support": 46
+   },
+   "engine_knock": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "support": 43
+   },
+   "misfire": {
+    "precision": 0.5909090909090909,
+    "recall": 0.9285714285714286,
+    "f1": 0.7222222222222222,
+    "support": 14
+   }
+  },
+  "actual_rows": [
+   [
+    37,
+    0,
+    9
+   ],
+   [
+    0,
+    43,
+    0
+   ],
+   [
+    1,
+    0,
+    13
+   ]
+  ]
+ }
+}

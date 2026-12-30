@@ -1,0 +1,309 @@
+{
+ "B0-s606": {
+  "original": {
+   "macro_f1": 0.8496301084536378,
+   "rows": [
+    [
+     38,
+     5,
+     3
+    ],
+    [
+     7,
+     36,
+     0
+    ],
+    [
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "by_source": {
+   "audioset / engine_knock / engine_knock": 36,
+   "audioset / engine_knock / healthy": 7,
+   "huggingface / healthy / healthy": 7,
+   "huggingface / healthy / misfire": 3,
+   "huggingface / misfire / engine_knock": 1,
+   "huggingface / misfire / misfire": 13,
+   "revix / healthy / engine_knock": 5,
+   "revix / healthy / healthy": 31
+  },
+  "hf_healthy_vs_misfire_balanced_acc": 0.8142857142857143,
+  "centre 2 s only": {
+   "macro_f1": 0.8069558453594597,
+   "rows": [
+    [
+     37,
+     6,
+     3
+    ],
+    [
+     8,
+     33,
+     2
+    ],
+    [
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "gain -20 dB": {
+   "macro_f1": 0.7017543859649122,
+   "rows": [
+    [
+     44,
+     1,
+     1
+    ],
+    [
+     17,
+     25,
+     1
+    ],
+    [
+     7,
+     0,
+     7
+    ]
+   ]
+  },
+  "noise 20 dB SNR": {
+   "macro_f1": 0.8189300411522634,
+   "rows": [
+    [
+     38,
+     5,
+     3
+    ],
+    [
+     11,
+     32,
+     0
+    ],
+    [
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "noise 10 dB SNR": {
+   "macro_f1": 0.795412286190153,
+   "rows": [
+    [
+     33,
+     10,
+     3
+    ],
+    [
+     7,
+     36,
+     0
+    ],
+    [
+     0,
+     2,
+     12
+    ]
+   ]
+  },
+  "low-pass 3.4 kHz": {
+   "macro_f1": 0.49976487610779524,
+   "rows": [
+    [
+     38,
+     8,
+     0
+    ],
+    [
+     9,
+     34,
+     0
+    ],
+    [
+     4,
+     10,
+     0
+    ]
+   ]
+  },
+  "phone band 300-3400": {
+   "macro_f1": 0.46738641475483583,
+   "rows": [
+    [
+     28,
+     18,
+     0
+    ],
+    [
+     4,
+     39,
+     0
+    ],
+    [
+     0,
+     14,
+     0
+    ]
+   ]
+  }
+ },
+ "C-res-s606": {
+  "original": {
+   "macro_f1": 0.8946204122674711,
+   "rows": [
+    [
+     38,
+     5,
+     3
+    ],
+    [
+     1,
+     42,
+     0
+    ],
+    [
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "by_source": {
+   "audioset / engine_knock / engine_knock": 42,
+   "audioset / engine_knock / healthy": 1,
+   "huggingface / healthy / engine_knock": 1,
+   "huggingface / healthy / healthy": 6,
+   "huggingface / healthy / misfire": 3,
+   "huggingface / misfire / engine_knock": 1,
+   "huggingface / misfire / misfire": 13,
+   "revix / healthy / engine_knock": 4,
+   "revix / healthy / healthy": 32
+  },
+  "hf_healthy_vs_misfire_balanced_acc": 0.7642857142857142,
+  "centre 2 s only": {
+   "macro_f1": 0.8583113020489095,
+   "rows": [
+    [
+     35,
+     7,
+     4
+    ],
+    [
+     4,
+     39,
+     0
+    ],
+    [
+     0,
+     0,
+     14
+    ]
+   ]
+  },
+  "gain -20 dB": {
+   "macro_f1": 0.8476190476190476,
+   "rows": [
+    [
+     42,
+     1,
+     3
+    ],
+    [
+     7,
+     36,
+     0
+    ],
+    [
+     3,
+     0,
+     11
+    ]
+   ]
+  },
+  "noise 20 dB SNR": {
+   "macro_f1": 0.8946204122674711,
+   "rows": [
+    [
+     38,
+     5,
+     3
+    ],
+    [
+     1,
+     42,
+     0
+    ],
+    [
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "noise 10 dB SNR": {
+   "macro_f1": 0.7515768008725755,
+   "rows": [
+    [
+     25,
+     14,
+     7
+    ],
+    [
+     0,
+     41,
+     2
+    ],
+    [
+     0,
+     1,
+     13
+    ]
+   ]
+  },
+  "low-pass 3.4 kHz": {
+   "macro_f1": 0.6146723646723647,
+   "rows": [
+    [
+     35,
+     9,
+     2
+    ],
+    [
+     2,
+     41,
+     0
+    ],
+    [
+     1,
+     11,
+     2
+    ]
+   ]
+  },
+  "phone band 300-3400": {
+   "macro_f1": 0.4876293297345929,
+   "rows": [
+    [
+     29,
+     17,
+     0
+    ],
+    [
+     2,
+     41,
+     0
+    ],
+    [
+     1,
+     13,
+     0
+    ]
+   ]
+  }
+ }
+}
