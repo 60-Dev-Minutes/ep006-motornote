@@ -1,0 +1,95 @@
+{
+ "threshold": 0.69,
+ "epochs": 60,
+ "params": 66849,
+ "accept_car_validation": {
+  "audioset/engine_knock": "39/43",
+  "huggingface/healthy": "12/12",
+  "huggingface/misfire": "16/16",
+  "revix/healthy": "7/40"
+ },
+ "tuning_fold4": {
+  "engine_accepted": "7/8",
+  "other_accepted": "26/392",
+  "speech_accepted": "0/160",
+  "worst": [
+   [
+    "toilet_flush",
+    5
+   ],
+   [
+    "rain",
+    5
+   ],
+   [
+    "helicopter",
+    5
+   ],
+   [
+    "airplane",
+    3
+   ],
+   [
+    "clapping",
+    2
+   ],
+   [
+    "washing_machine",
+    2
+   ],
+   [
+    "siren",
+    1
+   ],
+   [
+    "brushing_teeth",
+    1
+   ]
+  ]
+ },
+ "heldout_fold5": {
+  "engine_accepted": "8/8",
+  "other_accepted": "18/391",
+  "speech_accepted": "0/160",
+  "worst": [
+   [
+    "rain",
+    5
+   ],
+   [
+    "helicopter",
+    4
+   ],
+   [
+    "wind",
+    2
+   ],
+   [
+    "crackling_fire",
+    2
+   ],
+   [
+    "clapping",
+    2
+   ],
+   [
+    "thunderstorm",
+    1
+   ],
+   [
+    "washing_machine",
+    1
+   ],
+   [
+    "chainsaw",
+    1
+   ]
+  ]
+ },
+ "synthetic_accepted": "3/200",
+ "variant": {
+  "name": "ds",
+  "big": false,
+  "revix_positives": false
+ }
+}

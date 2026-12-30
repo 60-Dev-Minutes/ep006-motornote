@@ -9,3 +9,7 @@ EP006-MotorNote-GPU.zip
 data_sealed/
 *.onnx
 external/
+app/www/model/*
+app/www/vendor/*
+app/android/build/
+*.apk

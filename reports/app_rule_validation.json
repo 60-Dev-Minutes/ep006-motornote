@@ -1,0 +1,45 @@
+{
+ "config": {
+  "model": "C-res-s606",
+  "labels": [
+   "healthy",
+   "engine_knock",
+   "misfire"
+  ],
+  "engine_threshold": 0.69,
+  "min_treble": -6.1,
+  "min_top": 0.6,
+  "min_seconds": 6,
+  "min_level_db": -55,
+  "max_clipped": 0.002
+ },
+ "narrowband_flagged": "107/111",
+ "originals_flagged": "5/111",
+ "all": {
+  "abstain": 53,
+  "right": 51,
+  "wrong": 7
+ },
+ "huggingface": {
+  "abstain": 6,
+  "right": 18,
+  "wrong": 4
+ },
+ "audioset": {
+  "abstain": 11,
+  "right": 32
+ },
+ "revix": {
+  "abstain": 36,
+  "wrong": 3,
+  "right": 1
+ },
+ "fault_tagged_shown_as_healthy": "0/59",
+ "phone_recordings": {
+  "healthy -> abstain": 3,
+  "healthy -> healthy": 5,
+  "healthy -> misfire": 4,
+  "misfire -> abstain": 3,
+  "misfire -> misfire": 13
+ }
+}

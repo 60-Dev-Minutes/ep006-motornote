@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MotorNote</title><meta name="theme-color" content="#14181b">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header><h1>MotorNote</h1><span class="tag">Experimental</span></header>
+<main>
+  <section id="home">
+    <h2>Record your engine</h2>
+    <ol class="how"><li>Park outdoors with the engine idling.</li><li>Hold the phone about half a metre from the bonnet, clear of moving parts.</li><li>Record for 10 to 15 seconds without talking.</li></ol>
+    <button id="rec" class="primary">Start recording</button>
+    <button id="import" class="plain">Open an audio file</button><input id="file" type="file" accept="audio/*,.wav" hidden>
+    <p class="note">Audio is analysed and stored on this device only.</p>
+    <p id="error" class="error" role="alert" hidden></p>
+  </section>
+
+  <section id="live" hidden>
+    <p id="clock" class="clock">0.0<small> s</small></p>
+    <canvas id="liveWave" height="120" aria-hidden="true"></canvas>
+    <p id="liveText" class="livetext" aria-live="polite">Listening…</p>
+    <button id="stop" class="primary stop">Stop and assess</button>
+    <button id="cancel" class="plain">Discard</button>
+  </section>
+
+  <section id="result" hidden>
+    <button id="back" class="plain back">Back</button>
+    <div id="verdict" tabindex="-1"><h2></h2><p></p></div>
+    <canvas id="wave" height="96" role="img"></canvas>
+    <p id="legend" class="legend"></p>
+    <audio id="audio" controls></audio>
+    <div id="match"><h3>Closest match among training recordings</h3><div id="bars"></div><p class="note">These figures compare sounds. They are not the chance of a fault.</p></div>
+    <form id="details">
+      <h3>Details</h3>
+      <label>Vehicle<input name="vehicle" autocomplete="off" placeholder="e.g. 2014 Audi Q7 3.0 TDI"></label>
+      <label>Engine state<select name="state"><option value="">Not set</option><option>Cold start</option><option>Warm idle</option><option>Revving</option></select></label>
+      <label>What the mechanic found<select name="outcome"><option value="">Not checked yet</option><option value="healthy">No engine fault</option><option value="engine_knock">Knock confirmed</option><option value="misfire">Misfire confirmed</option><option value="other">Another fault</option></select></label>
+      <label>Notes<textarea name="notes" rows="2"></textarea></label>
+      <p id="saved" class="note" aria-live="polite"></p>
+    </form>
+    <div class="row"><button id="share" class="plain">Share recording</button><button id="del" class="plain danger">Delete</button></div>
+  </section>
+
+  <section id="history"><h2>Recordings</h2><ul id="list"></ul><p id="empty" class="note">Your recordings will appear here.</p></section>
+</main>
+<footer><p>MotorNote compares sounds. It cannot confirm a fault or rule one out, and it cannot tell you whether a car is safe to drive. If a warning light is on or something feels wrong, see a mechanic.</p></footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>
