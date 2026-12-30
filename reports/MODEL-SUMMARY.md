@@ -1,5 +1,7 @@
 # MotorNote detection model: technical summary
 
+> This describes the first model (v1), which earned the benchmark score. The app now uses v2: see `V2-RELIABILITY.md`.
+
 **Headline:** 0.958 macro F1 (106 of 111 correct, 95.5%) on a sealed test set, against 0.872 for the baseline.
 **Read it with this:** on 40 engine clips from outside the dataset, the app called 21 "knock". The score does not carry over to arbitrary recordings.
 

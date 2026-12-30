@@ -1,6 +1,6 @@
 {
  "config": {
-  "model": "C-res-s606",
+  "model": "v2-mix-band-ds",
   "labels": [
    "healthy",
    "engine_knock",
@@ -8,7 +8,7 @@
   ],
   "engine_threshold": 0.69,
   "min_treble": -6.1,
-  "min_top": 0.6,
+  "min_top": 0.5,
   "min_seconds": 6,
   "min_level_db": -55,
   "max_clipped": 0.002
@@ -16,30 +16,31 @@
  "narrowband_flagged": "107/111",
  "originals_flagged": "5/111",
  "all": {
-  "abstain": 53,
-  "right": 51,
-  "wrong": 7
+  "right": 49,
+  "wrong": 12,
+  "abstain": 50
  },
  "huggingface": {
-  "abstain": 6,
-  "right": 18,
-  "wrong": 4
+  "right": 21,
+  "wrong": 6,
+  "abstain": 1
  },
  "audioset": {
-  "abstain": 11,
-  "right": 32
+  "right": 24,
+  "wrong": 6,
+  "abstain": 13
  },
  "revix": {
   "abstain": 36,
-  "wrong": 3,
-  "right": 1
+  "right": 4
  },
- "fault_tagged_shown_as_healthy": "0/59",
+ "fault_tagged_shown_as_healthy": "8/59",
  "phone_recordings": {
-  "healthy -> abstain": 3,
-  "healthy -> healthy": 5,
-  "healthy -> misfire": 4,
-  "misfire -> abstain": 3,
-  "misfire -> misfire": 13
+  "healthy -> healthy": 9,
+  "healthy -> misfire": 3,
+  "misfire -> abstain": 1,
+  "misfire -> engine_knock": 1,
+  "misfire -> healthy": 2,
+  "misfire -> misfire": 12
  }
 }

@@ -2,10 +2,10 @@
 import sys, json, base64, threading, wave, tempfile, os, numpy as np, torch
 from pathlib import Path
 sys.path[:0] = [str(Path(__file__).parents[1]), str(Path(__file__).parent)]
-import motornote as m; from gate import Gate; from frontend import *; from serve import server
+import motornote as m, v2; from gate import Gate; from frontend import *; from serve import server
 from playwright.sync_api import sync_playwright
 shots = Path(sys.argv[1]) if len(sys.argv) > 1 else None
-c, _ = m.restore("C-res-s606"); s = torch.load("runs/gate.pt", weights_only=False); g = Gate(s["big"]); g.load_state_dict(s["net"]); g.to(m.DEV).eval()
+c = v2.restore(json.loads(v2.FZ.read_text())["variant"]); s = torch.load("runs/gate.pt", weights_only=False); g = Gate(s["big"]); g.load_state_dict(s["net"]); g.to(m.DEV).eval()
 def vec(i):
     r = np.random.default_rng(i); n = int(r.integers(8000, 160000)); t = np.arange(n) / SR; f = r.uniform(12, 60)
     x = sum(np.sin(2*np.pi*f*k*t + r.uniform(0, 6)) / k for k in range(1, 30)) * .05 + r.standard_normal(n) * 10 ** r.uniform(-3.5, -1) + (np.sin(2*np.pi*f/2*t) > .98) * r.standard_normal(n) * r.uniform(0, .4) + r.uniform(-.05, .05)
@@ -15,7 +15,7 @@ def wav(x):
 JS = """async b=>{const E=await import('./engine.js');const x=new Float32Array(Uint8Array.from(atob(b),c=>c.charCodeAt(0)).buffer);const r=await E.analyse(x);return [...r.p,r.engine]}"""
 srv = server(8607); threading.Thread(target=srv.serve_forever, daemon=True).start(); U = "http://localhost:8607/index.html"
 R, X = m.load("validation"); P = m.predict(c, X)
-def pick(l): return next(x for r, x, p in zip(R, X, P) if r["label"] == l and p.argmax() == m.LABELS.index(l) and p.max() > (.6 if l == "healthy" else .9) and r["source_dataset"] != "revix" and len(x) > 6.5 * SR)
+def pick(l): return next(x for r, x, p in zip(R, X, P) if r["label"] == l and p.argmax() == m.LABELS.index(l) and p.max() > .75 and r["source_dataset"] != "revix" and len(x) > 6.5 * SR)
 with sync_playwright() as pw:
     b = pw.chromium.launch(channel="chrome"); pg = b.new_page(); pg.goto(U); err = []; same = True
     for i in range(24):

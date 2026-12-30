@@ -1,0 +1,14 @@
+{
+ "v1 engine_knock +10 dB": "right fault 74/80, healthy 2, unclear 2",
+ "v2 engine_knock +10 dB": "right fault 49/80, healthy 23, unclear 8",
+ "v1 engine_knock +0 dB": "right fault 72/80, healthy 0, unclear 6",
+ "v2 engine_knock +0 dB": "right fault 26/80, healthy 46, unclear 8",
+ "v1 engine_knock -10 dB": "right fault 70/80, healthy 0, unclear 8",
+ "v2 engine_knock -10 dB": "right fault 5/80, healthy 70, unclear 3",
+ "v1 misfire +10 dB": "right fault 16/16, healthy 0, unclear 0",
+ "v2 misfire +10 dB": "right fault 14/16, healthy 0, unclear 2",
+ "v1 misfire +0 dB": "right fault 14/16, healthy 0, unclear 2",
+ "v2 misfire +0 dB": "right fault 11/16, healthy 4, unclear 1",
+ "v1 misfire -10 dB": "right fault 3/16, healthy 0, unclear 3",
+ "v2 misfire -10 dB": "right fault 0/16, healthy 15, unclear 1"
+}

@@ -2,7 +2,7 @@
 import subprocess, sys, time, base64, json
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parents[1]))
-import motornote as m
+import motornote as m, v2
 import urllib.request, websocket
 class Page:
     """Minimal DevTools client; WebView does not support Playwright's CDP attach."""
@@ -25,10 +25,10 @@ adb = lambda *a: subprocess.run(["adb", "-s", S, *a], capture_output=True).stdou
 adb("uninstall", "dev.motornote"); print(adb("install", str(Path(__file__).parent / "MotorNote-test.apk")).decode().strip()); adb("logcat", "-c")
 adb("shell", "am", "start", "-n", "dev.motornote/.MainActivity"); time.sleep(8)
 pid = adb("shell", "pidof", "dev.motornote").decode().strip(); adb("forward", "tcp:9333", f"localabstract:webview_devtools_remote_{pid}")
-R, X = m.load("validation"); P = m.predict(m.restore("C-res-s606")[0], X)
+R, X = m.load("validation"); P = m.predict(v2.restore(json.loads(v2.FZ.read_text())["variant"]), X)
 pg = Page(); print(pg.evaluate("location.href"), pg.evaluate("navigator.userAgent.match(/Chrome.[0-9]+/)[0]"))
 for l in ("engine_knock", "misfire"):
-    x, p = next((x, p) for r, x, p in zip(R, X, P) if r["label"] == l and p.argmax() == m.LABELS.index(l) and p.max() > .9 and len(x) > 6.5 * m.SR)
+    x, p = next((x, p) for r, x, p in zip(R, X, P) if r["label"] == l and p.argmax() == m.LABELS.index(l) and p.max() > .75 and len(x) > 6.5 * m.SR)
     q = pg.evaluate("""async b=>{const E=await import('./engine.js');const x=new Float32Array(Uint8Array.from(atob(b),c=>c.charCodeAt(0)).buffer);const t=performance.now(),r=await E.analyse(x);return{p:r.p,v:r.verdict,ms:(performance.now()-t)/r.windows.length}}""", base64.b64encode(x.tobytes()).decode())
     e = max(abs(a - b) for a, b in zip(q["p"], p)); print(l, "->", q["v"], f"error {e:.1e}, {q['ms']:.0f} ms per window (emulator)"); assert q["v"] == l and e < 1e-3
 pg.evaluate("document.getElementById('rec').click()"); time.sleep(3); (D / "a_perm.png").write_bytes(adb("exec-out", "screencap", "-p"))

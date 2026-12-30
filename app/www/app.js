@@ -3,9 +3,9 @@ import { load, windowAt, analyse, assess } from "./engine.js";
 const $ = id => document.getElementById(id), MAX = 30 * SR;
 const NAMES = { healthy: "Healthy", engine_knock: "Knock", misfire: "Misfire" };
 const COPY = {
-  healthy: ["No knock or misfire heard", "This sounds closest to recordings labelled healthy. That does not rule out a fault."],
-  engine_knock: ["Sounds like engine knock", "This is close to recordings labelled as knock, but false alarms are likely: 21 of 40 ordinary engine recordings in our check also got this result. Diesels and older engines can sound similar. Ask a mechanic if it repeats."],
-  misfire: ["Sounds like a misfire", "This is close to recordings labelled as misfire, but false alarms are common: 4 of 12 healthy engines in our phone-recording check also got this result. Record again, and ask a mechanic if it repeats."],
+  healthy: ["No knock or misfire heard", "This sounds closest to ordinary engines. That does not rule out a fault: 8 of 80 knock recordings in our tests also got this result."],
+  engine_knock: ["Sounds like engine knock", "This is close to recordings labelled as knock. It can be a false alarm: 16 of 161 ordinary engine recordings in our tests also got this result. Record again, and ask a mechanic if it repeats."],
+  misfire: ["Sounds like a misfire", "This is close to recordings labelled as misfire. It can be a false alarm: 4 of 24 healthy phone recordings in our tests also got this result. Record again, and ask a mechanic if it repeats."],
   short: ["Recording too short", "Record at least 6 seconds of steady engine sound."],
   quiet: ["Recording too quiet", "Move closer to the engine and try again."],
   clipped: ["Recording overloaded", "The sound was too loud for the microphone. Move further away and try again."],

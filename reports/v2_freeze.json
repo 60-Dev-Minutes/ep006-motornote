@@ -1,0 +1,12 @@
+{
+ "variant": "mix-band-ds",
+ "frozen_at": "2026-12-30T03:31:54+00:00",
+ "sha256": "9f1a3f88e48b6c626fb0c60ce25bb2f693ec60c06aea25a5645d78c3c88cc2b1",
+ "fault_threshold": 0.5,
+ "validation": {
+  "ordinary_false_alarms": "0/58",
+  "knock": "31/43",
+  "misfire": "12/16",
+  "healthy_called_fault": "4/52"
+ }
+}

@@ -1,5 +1,5 @@
 # MotorNote EP006 research pipeline
-Model summary: `reports/MODEL-SUMMARY.md`. Recording app: `app/README.md`. Results: `reports/EP006-REPORT.md`. Rules frozen before training: `PROTOCOL-DECISIONS.md`. Spec: `MotorNote-Research-Spec.md`.
+Reliability retrain (current app model): `reports/V2-RELIABILITY.md`. First model summary: `reports/MODEL-SUMMARY.md`. Recording app: `app/README.md`. Results: `reports/EP006-REPORT.md`. Rules frozen before training: `PROTOCOL-DECISIONS.md`. Spec: `MotorNote-Research-Spec.md`.
 
 Setup (Python 3.11, Windows or Linux; on Linux use `.venv/bin/python`):
 ```sh

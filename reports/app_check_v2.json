@@ -1,0 +1,54 @@
+{
+ "garage cars": {
+  "n": 80,
+  "healthy": 73,
+  "unclear": 3,
+  "no_engine": 4
+ },
+ "fsd50k engines": {
+  "n": 41,
+  "no_engine": 23,
+  "healthy": 12,
+  "misfire": 1,
+  "engine_knock": 5
+ },
+ "esc50 engines": {
+  "n": 40,
+  "healthy": 21,
+  "no_engine": 4,
+  "engine_knock": 11,
+  "unclear": 4
+ },
+ "kwerimoto test healthy": {
+  "n": 53,
+  "healthy": 15,
+  "misfire": 1,
+  "no_engine": 36,
+  "muffled": 1
+ },
+ "kwerimoto test engine_knock": {
+  "n": 42,
+  "engine_knock": 25,
+  "no_engine": 6,
+  "healthy": 4,
+  "unclear": 4,
+  "muffled": 3
+ },
+ "kwerimoto test misfire": {
+  "n": 16,
+  "misfire": 16
+ },
+ "kwerimoto test healthy, phone source only": {
+  "n": 12,
+  "healthy": 11,
+  "misfire": 1
+ },
+ "extra knock": {
+  "n": 38,
+  "muffled": 2,
+  "engine_knock": 18,
+  "healthy": 4,
+  "no_engine": 13,
+  "unclear": 1
+ }
+}
