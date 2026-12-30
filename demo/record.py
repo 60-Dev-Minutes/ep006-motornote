@@ -20,7 +20,7 @@ def wait(js, t=20):
     raise TimeoutError(js)
 ui = lambda: adb("exec-out", "uiautomator", "dump", "/dev/tty")
 top = int(re.search(r'class="android.webkit.WebView"[^>]*bounds="\[\d+,(\d+)\]', ui()).group(1)); dpr = ev("devicePixelRatio"); print("webview top", top, "dpr", dpr)
-clips = {k: base64.b64encode((H / f"{k}.wav").read_bytes()).decode() for k in ("speech", "mercury", "idling")}
+clips = {k: base64.b64encode((H / f"{k}.wav").read_bytes()).decode() for k in ("speech", "diesel", "idling", "triumph")}
 ev("window.__c={};" + ";".join(f"__c.{k}='{v}'" for k, v in clips.items()) + """;(()=>{const real=navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
 navigator.mediaDevices.getUserMedia=async o=>{const s=await real(o);s.getTracks().forEach(t=>t.stop());const c=new AudioContext(),b=await c.decodeAudioData(Uint8Array.from(atob(__c[__k]),x=>x.charCodeAt(0)).buffer),q=c.createBufferSource(),d=new MediaStreamAudioDestinationNode(c,{channelCount:1});q.buffer=b;q.connect(d);await c.resume();q.start();window.__t=Date.now();return d.stream}})();0""")
 E, T0 = [], None
@@ -38,8 +38,9 @@ def session(k, secs):
     if k == "speech": time.sleep(2); log("permission"); button(r'permission_allow_foreground_only_button"')
     wait("window.__t>0&&!document.getElementById('live').hidden"); log("record", clip=k); time.sleep(secs); tap("#stop"); wait("!document.getElementById('result').hidden"); log("result", clip=k, verdict=ev("document.querySelector('#verdict h2').innerText")); time.sleep(5)
 session("speech", 7); tap("#back"); time.sleep(1.2)
-session("mercury", 9); tap("#back"); time.sleep(1.2)
-session("idling", 9); scroll(330); log("bars"); time.sleep(4)
+session("diesel", 9); tap("#back"); time.sleep(1.2)
+session("idling", 9); tap("#back"); time.sleep(1.2)
+session("triumph", 9); scroll(330); log("bars"); time.sleep(4)
 scroll(9999); time.sleep(1.2); log("details"); tap("[name=vehicle]"); time.sleep(1.5); adb("shell", "input", "text", "Demo%scar"); time.sleep(.8); adb("shell", "input", "keyevent", "4"); time.sleep(1.2)
 scroll(9999); time.sleep(.8); tap("[name=outcome]"); time.sleep(1.5); button(r'text="No engine fault"'); time.sleep(3)
 scroll(0); time.sleep(1); tap("#back"); time.sleep(.8); log("history"); time.sleep(5); log("end")

@@ -9,8 +9,8 @@ at = lambda k, c=None: next(e["t"] for e in E if e["kind"] == k and (c is None o
 stop = lambda c: next(e["t"] for e in E if e["kind"] == "tap" and e["t"] > at("record", c)); pick = [e["t"] for e in E if e["kind"] == "tap" and at("details") < e["t"] < at("history")][-2]
 S = [(4.4, 6.9, "Tap record", "No internet permission, so recordings stay on the phone.")]   # start, end, headline, line
 for c, h, s, h2, s2, a, b in (("speech", "Test 1: someone talking", "There's no engine here. Will it notice?", "No engine, no verdict", "It checks for an engine first.", 3.4, 3.4),
-    ("mercury", "Test 2: a 1951 Mercury starting", "The bars change colour as it listens.", "Closest to healthy", "That does not rule out a fault.", 4.6, 4),
-    ("idling", "Test 3: a car idling", "Nobody told us what condition it's in.", "It says knock. Is it right?", "Don't bet on it. 21 of 40 ordinary engine clips got this same result.", 5, 5)):
+    ("diesel", "Test 2: a diesel idling", "Our first model was 99% sure this was knock.", "Now: closest to healthy", "Version 2 also learned from ordinary cars. It can still miss a fault.", 4.6, 4.4),
+    ("triumph", "Test 3: a Triumph", "Nobody told us what condition it's in.", "It says knock. Is it right?", "Maybe not. 16 of 161 ordinary engine recordings still got this result.", 4.6, 5)):
     S += [(at("record", c), at("record", c) + a, h, s), (stop(c) - .6, at("result", c), h, s), (at("result", c), at("result", c) + b, h2, s2)]
 S += [(pick - 1.2, pick + 3, "Add what the mechanic found", "Example entry. Real answers are what a better model needs."), (at("history"), at("history") + 2.6, "Every recording is kept", "Replay it or share it with a workshop.")]
 def para(d, y, t, f, col, lh, w=940, cx=W // 2):
@@ -28,13 +28,13 @@ def card(parts):
     im = Image.new("RGB", (W, HT), BG); d = ImageDraw.Draw(im)
     for y, t, s, b, c in parts: para(d, y, t, font(s, b), c, int(s * 1.36), 860)
     return im
-TITLE = card([(640, "MotorNote", 128, True, AMB), (850, "Can a phone hear what's wrong with an engine?", 62, False, INK), (1060, "Early prototype demo", 40, False, SOFT)])
-END = card([(260, "Promising, not ready", 84, True, AMB), (440, "Too many false alarms: 21 of 40 ordinary engine clips came back as knock.", 48, False, INK), (690, "Not tested on a real phone beside a real car. It can't diagnose a fault or say a car is safe to drive.", 48, False, INK),
-    (1160, "Sounds, looped and level-adjusted: \"1951 Mercury-Turnover and Cold Start\" by lonemonk (Freesound 62565, CC BY). \"Car Engine Idling\" by jpkweli (Freesound 154758, CC0). Both via ESC-50. Speech: LibriSpeech (CC BY 4.0).", 28, False, SOFT)])
+TITLE = card([(640, "MotorNote", 128, True, AMB), (850, "Can a phone hear what's wrong with an engine?", 62, False, INK), (1060, "Prototype demo, version 2", 40, False, SOFT)])
+END = card([(230, "Better, not finished", 84, True, AMB), (410, "Model tests, ordinary engines called faulty: 94 of 161 with version 1, 19 of 161 with version 2.", 48, False, INK), (640, "The cost: it finds fewer real knocks, 55 of 80 instead of 69.", 48, False, INK), (810, "Not tested on a real phone beside a real car. It can't diagnose a fault or say a car is safe to drive.", 48, False, INK),
+    (1160, "Sounds, looped and level-adjusted: \"Diesel_start_idle2\" by phenoxy (Freesound 195451, CC BY). \"Triumph start and idle\" by lonemonk (107228, CC BY). Both via ESC-50. Speech: LibriSpeech (CC BY 4.0).", 28, False, SOFT)])
 subprocess.run([FF, "-v", "error", "-i", str(H / "take.mp4"), "-vf", f"fps={FPS},scale={PW}:{PH}", "-f", "rawvideo", "-pix_fmt", "rgb24", str(H / "raw.rgb"), "-y"], check=True)
 V = np.memmap(H / "raw.rgb", np.uint8, "r").reshape(-1, PH, PW, 3); m = V[:, PH // 2, PW // 2].astype(int); f0 = int(np.flatnonzero((m[:, 0] > 200) & (m[:, 1] < 80) & (m[:, 2] > 200))[0])
 TS, ES, sr = 2.2, 7.0, 48000; full = np.zeros(int((at("end") + 5) * sr), np.float32)
-for k in ("speech", "mercury", "idling"):
+for k in ("speech", "diesel", "triumph"):
     x, _ = sf.read(H / f"{k}.wav", dtype="float32"); a = at("record", k); x = x[:int((stop(k) - a) * 16000)]; x = np.interp(np.arange(len(x) * 3) / 3, np.arange(len(x)), x).astype(np.float32); x *= min(.09 / x.std(), .9 / abs(x).max()); i = int(a * sr); full[i:i + len(x)] += x
 A = [np.zeros(int(TS * FPS) * sr // FPS, np.float32)]; N = [round((b - a) * FPS) for a, b, *_ in S]
 for (a, *_), n in zip(S, N): c = full[int(a * sr):int(a * sr) + n * sr // FPS].copy(); f = np.linspace(0, 1, 1200); c[:1200] *= f; c[-1200:] *= f[::-1]; A.append(c)
