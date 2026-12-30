@@ -13,3 +13,4 @@ app/www/model/*
 app/www/vendor/*
 app/android/build/
 *.apk
+*.idsig
