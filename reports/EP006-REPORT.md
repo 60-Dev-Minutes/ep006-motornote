@@ -32,6 +32,9 @@ A rule that knows **only the source website** scores **0.8665** on the same test
 - On validation, low-pass filtering at 3.4 kHz drops the finalist from 0.895 to 0.615, and a phone-call band to 0.488.
   Noise at 10 dB SNR drops it to 0.752, below B0 at 0.795.
 
+- Added 30 December, after the medal run: on 40 engine clips from outside the dataset (condition unknown), the app called 21 knock.
+  See `reports/external_engine_check.json`.
+
 ## Leakage found and handled
 The published split treats each Hugging Face file as independent. Alignment found exact copies and what appear to be two
 phones recording one engine at once: 22 train/test and 26 train/validation pairs.
