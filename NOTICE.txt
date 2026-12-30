@@ -1,0 +1,898 @@
+MotorNote 0.1: notices and credits
+
+Experimental, for non-commercial research and education only. MotorNote compares sounds. It cannot confirm a fault,
+rule one out, or tell you whether a car is safe to drive.
+
+The app contains no recordings. Its models were trained or checked with the audio below, which was resampled, cut and mixed.
+
+KweriMoto Engine Sounds, https://huggingface.co/datasets/rayyyyy007/kwerimoto-engine-sounds
+  Offered for research and education. It gathers clips from Revix, from RashmiKarunarathne/MyDataSet (no licence stated)
+  and from YouTube videos listed in Google AudioSet, whose audio belongs to the uploaders.
+Sounds of Vehicle Internal Combustion Engines, Ciric and Milivojcevic, https://doi.org/10.5281/zenodo.18777405, CC BY 4.0
+ESC-50, Karol J. Piczak, https://github.com/karolpiczak/ESC-50, CC BY-NC
+LibriSpeech, Panayotov et al., https://www.openslr.org/12, CC BY 4.0
+FSD50K, Fonseca et al., https://zenodo.org/records/4060432. A subset of these engine clips was used for training and testing:
+- "bombay road noise.mp3" by rhadniel, Freesound 275558, http://creativecommons.org/licenses/by/3.0/
+- "Engine Roar #1.wav" by deleted_user_4401185, Freesound 246275, http://creativecommons.org/licenses/by/3.0/
+- "Vehicle passing - driving car - lorry - van - bus - tractor - truck" by Jagadamba, Freesound 257034, http://creativecommons.org/licenses/by/3.0/
+- "Vehicle passing - driving car - lorry - van - bus - tractor - truck" by Jagadamba, Freesound 257028, http://creativecommons.org/licenses/by/3.0/
+- "Henkilöauto, lähtö jäällä, renkaat sutivat / A car, start, pulling away on the ice, studded tyres skidding, Saab 9000 turbo, a 1993 model" by YleArkisto, Freesound 262679, http://creativecommons.org/licenses/by/3.0/
+- "VHCL - Engine Turning Over v8.wav" by conleec, Freesound 274460, http://creativecommons.org/licenses/by/3.0/
+- "vehicles-engine_2.wav" by Lau7, Freesound 156212, http://creativecommons.org/publicdomain/zero/1.0/
+- "diesel engine start.wav" by ElGeorgia, Freesound 241756, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Pass.wav" by temawas, Freesound 262759, http://creativecommons.org/licenses/by/3.0/
+- "electric car" by wishniak, Freesound 133751, http://creativecommons.org/publicdomain/zero/1.0/
+- "2012 Camry Engine Revving 3.wav" by DomainHunter, Freesound 370318, http://creativecommons.org/licenses/by/3.0/
+- "2012 Camry 2200rpm.wav" by DomainHunter, Freesound 370320, http://creativecommons.org/licenses/by/3.0/
+- "2012 Camry Start Exterior.wav" by DomainHunter, Freesound 370323, http://creativecommons.org/licenses/by/3.0/
+- "R05_0188.mp3" by Omar Alvarado, Freesound 251553, http://creativecommons.org/licenses/by/3.0/
+- "Starting car recorded from inside.WAV" by magnus589, Freesound 269480, http://creativecommons.org/licenses/by/3.0/
+- "R05_0336.wav" by Omar Alvarado, Freesound 251562, http://creativecommons.org/licenses/by/3.0/
+- "HONDA CR-V START.wav" by xtrgamr, Freesound 253614, http://creativecommons.org/licenses/by/3.0/
+- "1950 Ford Mercury ignition, rev and cruise" by peridactyloptrix, Freesound 319691, http://creativecommons.org/licenses/by/3.0/
+- "Scooter.wav" by suonidigenova, Freesound 55035, http://creativecommons.org/publicdomain/zero/1.0/
+- "AMB_Ext_Auto_Engine_001.wav" by conleec, Freesound 148628, http://creativecommons.org/publicdomain/zero/1.0/
+- "toy_car_motor_engine_loop_sound" by qubodup, Freesound 143658, http://creativecommons.org/licenses/by/3.0/
+- "Car - Pulling away" by manychefsbroth, Freesound 151876, http://creativecommons.org/licenses/by/3.0/
+- "Car - Start and Revving " by manychefsbroth, Freesound 151877, http://creativecommons.org/licenses/by/3.0/
+- "2010 Corolla 2000rpm.wav" by DomainHunter, Freesound 381776, http://creativecommons.org/licenses/by/3.0/
+- "2012 Camry Cold Start with seatbelt chime.wav" by DomainHunter, Freesound 370025, http://creativecommons.org/licenses/by/3.0/
+- "Driver widow up - Suzuki.wav" by LOVEBURD, Freesound 329611, http://creativecommons.org/publicdomain/zero/1.0/
+- "Minitractor (small tractor)" by tsidilin, Freesound 162188, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chevrolet_Lacetti_1.4_start_161018_0285.wav" by AlexanderChe, Freesound 362942, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chevrolet_Lacetti_1.4_engine_start_working_161018_0278.wav" by AlexanderChe, Freesound 362943, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chevrolet_Lacetti_1.4_engine_start_stop_161018_0279.wav" by AlexanderChe, Freesound 362944, http://creativecommons.org/publicdomain/zero/1.0/
+- "2012 Camry Start Interior.wav" by DomainHunter, Freesound 368626, http://creativecommons.org/licenses/by/3.0/
+- "Car engine idle 2" by RAPTOR15, Freesound 349171, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car engine rev inside.mp3" by Omar Alvarado, Freesound 115199, http://creativecommons.org/licenses/by/3.0/
+- "engine_start.wav" by RichieMcMullen, Freesound 386800, http://creativecommons.org/publicdomain/zero/1.0/
+- "crankcrash.wav" by bugfish, Freesound 72113, http://creativecommons.org/licenses/by/3.0/
+- "truck brakes.flac" by Corsica_S, Freesound 22885, http://creativecommons.org/licenses/by/3.0/
+- "peugot 206 car interior accelerating and breaking suddenly suspension and tire squeek bumping objects inside vehicle" by jorickhoofd, Freesound 176641, http://creativecommons.org/licenses/by/3.0/
+- "car_inside_start_idle_diesel_engine.wav" by Loffy, Freesound 89948, http://creativecommons.org/licenses/by/3.0/
+- "Cars_Passing_By_Rainy_Day_Atmo.WAV" by equiloud, Freesound 334903, http://creativecommons.org/licenses/by/3.0/
+- "Rev and Pull.wav" by wikusv, Freesound 232271, http://creativecommons.org/licenses/by/3.0/
+- "carstart.wav" by j1987, Freesound 123022, http://creativecommons.org/publicdomain/zero/1.0/
+- "RecyclingPart1.wav" by thegreenguerilla, Freesound 164305, http://creativecommons.org/licenses/by/3.0/
+- "carr_on.wav" by anez, Freesound 403458, http://creativecommons.org/licenses/by/3.0/
+- "Electric power sander 01" by Jagadamba, Freesound 258052, http://creativecommons.org/licenses/by/3.0/
+- "sewing machine ambient MS 141121_0462.wav" by klankbeeld, Freesound 256037, http://creativecommons.org/licenses/by/3.0/
+- "sound-sewing-machine.mp3" by vanads, Freesound 415791, http://creativecommons.org/licenses/by/3.0/
+- "gen_off.wav" by simplen00b, Freesound 182328, http://creativecommons.org/publicdomain/zero/1.0/
+- "sewing machine ambient MS 141121_0463.wav" by klankbeeld, Freesound 256074, http://creativecommons.org/licenses/by/3.0/
+- "djparanoia_washmachine03_175.wav" by djparanoia, Freesound 407647, http://creativecommons.org/licenses/by/3.0/
+- "djparanoia_washmachine02_175.wav" by djparanoia, Freesound 407648, http://creativecommons.org/licenses/by/3.0/
+- "djparanoia_washmachine01_175.wav" by djparanoia, Freesound 407649, http://creativecommons.org/licenses/by/3.0/
+- "microwave.wav" by conradts, Freesound 190581, http://creativecommons.org/publicdomain/zero/1.0/
+- "scooters pass bys.wav" by buddhabeats, Freesound 168060, http://creativecommons.org/licenses/by/3.0/
+- "washing machine" by qlevihirs, Freesound 141450, http://creativecommons.org/publicdomain/zero/1.0/
+- "SFX_Car_Engine_Inside_RPMMed.wav" by GiocoSound, Freesound 401547, http://creativecommons.org/publicdomain/zero/1.0/
+- "brokenfridge.WAV" by stomachache, Freesound 45198, http://creativecommons.org/publicdomain/zero/1.0/
+- "SFX_Car_Engine_Outside_RPMHigh.wav" by GiocoSound, Freesound 401551, http://creativecommons.org/publicdomain/zero/1.0/
+- "fridge.wav" by sforsman, Freesound 383122, http://creativecommons.org/licenses/by/3.0/
+- "SFX_Car_Engine_Outside_RPMMed.wav" by GiocoSound, Freesound 401555, http://creativecommons.org/publicdomain/zero/1.0/
+- "dryer cycle.wav" by sforsman, Freesound 383124, http://creativecommons.org/licenses/by/3.0/
+- "car hand brake while engine is running" by hintringer, Freesound 250007, http://creativecommons.org/publicdomain/zero/1.0/
+- "시동거는소리.wav" by ekdhs0115, Freesound 270493, http://creativecommons.org/publicdomain/zero/1.0/
+- "Motor Loop.wav" by soundjoao, Freesound 325808, http://creativecommons.org/publicdomain/zero/1.0/
+- "Motor Loop 3.wav" by soundjoao, Freesound 325809, http://creativecommons.org/publicdomain/zero/1.0/
+- "BEAT08MT.WAV" by terminal, Freesound 22706, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw Start.wav" by esperri, Freesound 118971, http://creativecommons.org/publicdomain/zero/1.0/
+- "Screwdriver 5.wav" by kwahmah_02, Freesound 250057, http://creativecommons.org/licenses/by/3.0/
+- "Screwdriver 1.wav" by kwahmah_02, Freesound 250061, http://creativecommons.org/licenses/by/3.0/
+- "Screwdriver 3.wav" by kwahmah_02, Freesound 250062, http://creativecommons.org/licenses/by/3.0/
+- "Screwdriver 2.wav" by kwahmah_02, Freesound 250063, http://creativecommons.org/licenses/by/3.0/
+- "Drill To Brain" by qubodup, Freesound 211187, http://creativecommons.org/licenses/by/3.0/
+- "lawnmower.wav" by gadzooks, Freesound 20737, http://creativecommons.org/licenses/by/3.0/
+- "Main Engine.wav" by EnduringAutomotive, Freesound 170248, http://creativecommons.org/licenses/by/3.0/
+- "Mysterious rumbling with water.MP3" by SoundsForHim, Freesound 395652, http://creativecommons.org/publicdomain/zero/1.0/
+- "cylinder_mower.mp3" by yacou, Freesound 190892, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing_mashine.wav" by g_beatrix, Freesound 240075, http://creativecommons.org/publicdomain/zero/1.0/
+- "SonicSnap_GPSUK_sewing machine.wav" by thecityrings, Freesound 156107, http://creativecommons.org/licenses/by/3.0/
+- "tůr motoru.wav" by 13GPanska_Sekera_Krystof, Freesound 377297, http://creativecommons.org/publicdomain/zero/1.0/
+- "típ motoru.wav" by 13GPanska_Sekera_Krystof, Freesound 377301, http://creativecommons.org/publicdomain/zero/1.0/
+- "Balconey_Back_1-7-09_GaryBard.wav" by GaryBard, Freesound 66011, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Idle 1.wav" by JustinBW, Freesound 70114, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Idle 2.wav" by JustinBW, Freesound 70115, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Shut Down.wav" by JustinBW, Freesound 70116, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Shutdown 1.wav" by JustinBW, Freesound 70117, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Shutdown 2.wav" by JustinBW, Freesound 70118, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Shutdown 3.wav" by JustinBW, Freesound 70119, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Startup 1.wav" by JustinBW, Freesound 70120, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Startup 2.wav" by JustinBW, Freesound 70121, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Startup 3.wav" by JustinBW, Freesound 70122, http://creativecommons.org/licenses/by/3.0/
+- "CM Lawnmower Startup 4.wav" by JustinBW, Freesound 70123, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_rinse cycle 1.wav" by JustinBW, Freesound 70155, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_rinse cycle 2.wav" by JustinBW, Freesound 70156, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_rinse cycle 3.wav" by JustinBW, Freesound 70157, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_rinse cycle 4.wav" by JustinBW, Freesound 70158, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_rinse cycle transition.wav" by JustinBW, Freesound 70159, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash cycle transition.wav" by JustinBW, Freesound 70160, http://creativecommons.org/licenses/by/3.0/
+- "Dryer" by tymorafarr, Freesound 256529, http://creativecommons.org/publicdomain/zero/1.0/
+- "washing machine_wash2 cycle .wav" by JustinBW, Freesound 70162, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash3 cycle .wav" by JustinBW, Freesound 70163, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash3 cycle transition.wav" by JustinBW, Freesound 70164, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash3 cycle2 .wav" by JustinBW, Freesound 70165, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash cycle.wav" by JustinBW, Freesound 70161, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash3 cycle4.wav" by JustinBW, Freesound 70167, http://creativecommons.org/licenses/by/3.0/
+- "washing machine_wash3 cycle3.wav" by JustinBW, Freesound 70166, http://creativecommons.org/licenses/by/3.0/
+- "Aston Exhaust 2.aif" by victormalloy, Freesound 113180, http://creativecommons.org/publicdomain/zero/1.0/
+- "Aston growl all.aif" by victormalloy, Freesound 113183, http://creativecommons.org/publicdomain/zero/1.0/
+- "Aston low rev growl.aif" by victormalloy, Freesound 113184, http://creativecommons.org/publicdomain/zero/1.0/
+- "scooter_pass-by_speed up3.wav" by buddhabeats, Freesound 168479, http://creativecommons.org/licenses/by/3.0/
+- "scooter_pass-by4.wav" by buddhabeats, Freesound 168480, http://creativecommons.org/licenses/by/3.0/
+- "scooter_pass-by2.wav" by buddhabeats, Freesound 168481, http://creativecommons.org/licenses/by/3.0/
+- "Ferarri growl off.aif" by victormalloy, Freesound 113190, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ignition Aston 2.aif" by victormalloy, Freesound 113192, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ignition Aston.aif" by victormalloy, Freesound 113193, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ignition Ferarri 2.aif" by victormalloy, Freesound 113194, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ignition Mustang.aif" by victormalloy, Freesound 113197, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ignition Porsche growl 2.aif" by victormalloy, Freesound 113198, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ignition Porsche growl 3.aif" by victormalloy, Freesound 113199, http://creativecommons.org/publicdomain/zero/1.0/
+- "eps001.wav" by kwahmah_02, Freesound 268848, http://creativecommons.org/licenses/by/3.0/
+- "Toy car rolling in.wav" by domestophonics, Freesound 420402, http://creativecommons.org/publicdomain/zero/1.0/
+- "Toy car passing by.wav" by domestophonics, Freesound 420403, http://creativecommons.org/publicdomain/zero/1.0/
+- "Maserati ignition 1.aif" by victormalloy, Freesound 113209, http://creativecommons.org/publicdomain/zero/1.0/
+- "Maserati ignition 2.aif" by victormalloy, Freesound 113210, http://creativecommons.org/publicdomain/zero/1.0/
+- "Maserati ignition 3.aif" by victormalloy, Freesound 113211, http://creativecommons.org/publicdomain/zero/1.0/
+- "Porsche fire ignition.aif" by victormalloy, Freesound 113215, http://creativecommons.org/publicdomain/zero/1.0/
+- "Porsche idle.aif" by victormalloy, Freesound 113216, http://creativecommons.org/publicdomain/zero/1.0/
+- "Porsche off growl.aif" by victormalloy, Freesound 113217, http://creativecommons.org/publicdomain/zero/1.0/
+- "Lawnmower background sound" by astrand, Freesound 156223, http://creativecommons.org/publicdomain/zero/1.0/
+- "lawn mowers.wav" by laspaziale, Freesound 92741, http://creativecommons.org/licenses/by/3.0/
+- "maquina de costura" by Orfeu, Freesound 137821, http://creativecommons.org/licenses/by/3.0/
+- "Ice Drill" by qubodup, Freesound 162405, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric drill 1" by Jagadamba, Freesound 387694, http://creativecommons.org/licenses/by/3.0/
+- "Electric drill 4" by Jagadamba, Freesound 387699, http://creativecommons.org/licenses/by/3.0/
+- "Electric drill 2" by Jagadamba, Freesound 387701, http://creativecommons.org/licenses/by/3.0/
+- "Electric drill 7" by Jagadamba, Freesound 387702, http://creativecommons.org/licenses/by/3.0/
+- "Electric drill 6" by Jagadamba, Freesound 387703, http://creativecommons.org/licenses/by/3.0/
+- "Compressor_Running.wav" by mickyman5000, Freesound 340627, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Start_2.wav" by mickyman5000, Freesound 340630, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Start.wav" by mickyman5000, Freesound 340631, http://creativecommons.org/publicdomain/zero/1.0/
+- "Factory_Crane_Bang.wav" by mickyman5000, Freesound 340632, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Forward_to_Rev_Up.wav" by mickyman5000, Freesound 340635, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Reversing.wav" by mickyman5000, Freesound 340637, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Rev_Down_to_Idle.wav" by mickyman5000, Freesound 340638, http://creativecommons.org/publicdomain/zero/1.0/
+- "Massey_Engine_Dry_Turn_Burn.wav" by mickyman5000, Freesound 340639, http://creativecommons.org/publicdomain/zero/1.0/
+- "Massey_Engine_Loop.wav" by mickyman5000, Freesound 340640, http://creativecommons.org/publicdomain/zero/1.0/
+- "Drive by Van" by Mochni, Freesound 365219, http://creativecommons.org/publicdomain/zero/1.0/
+- "Machine2.wav" by lupalenzuela, Freesound 328359, http://creativecommons.org/publicdomain/zero/1.0/
+- "Massey_Engine_Start.wav" by mickyman5000, Freesound 340651, http://creativecommons.org/publicdomain/zero/1.0/
+- "Massey_Engine_Slow_Rev_Up.wav" by mickyman5000, Freesound 340652, http://creativecommons.org/publicdomain/zero/1.0/
+- "Massey_Engine_Quick_Rev_Up_Down_2.wav" by mickyman5000, Freesound 340653, http://creativecommons.org/publicdomain/zero/1.0/
+- "Massey_Engine_Quick_Rev_Up_Down_1.wav" by mickyman5000, Freesound 340654, http://creativecommons.org/publicdomain/zero/1.0/
+- "washing2.wav" by AlienXXX, Freesound 82606, http://creativecommons.org/licenses/by/3.0/
+- "Massey_Engine_Stop.wav" by mickyman5000, Freesound 340658, http://creativecommons.org/publicdomain/zero/1.0/
+- "big_engine.mp3" by Taira Komori, Freesound 213685, http://creativecommons.org/licenses/by/3.0/
+- "ATV_Engine_Medium_Rev.wav" by mickyman5000, Freesound 340668, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV_Engine_Idle_2.wav" by mickyman5000, Freesound 340669, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV_Engine_Idle.wav" by mickyman5000, Freesound 340670, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV_Engine_3_Revs.wav" by mickyman5000, Freesound 340671, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV_Engine_Revving.wav" by mickyman5000, Freesound 340675, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV_Engine_Turn_4.wav" by mickyman5000, Freesound 340676, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV_Engine_Turn_3.wav" by mickyman5000, Freesound 340677, http://creativecommons.org/publicdomain/zero/1.0/
+- "Roul06*.aiff" by cahen, Freesound 191171, http://creativecommons.org/licenses/by/3.0/
+- "Roul03.aiff" by cahen, Freesound 191172, http://creativecommons.org/licenses/by/3.0/
+- "JCB_Engine_Start_Quick.wav" by mickyman5000, Freesound 340680, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Throttle_Tapping.wav" by mickyman5000, Freesound 340681, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Shutoff.wav" by mickyman5000, Freesound 340682, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Start.wav" by mickyman5000, Freesound 340683, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Revving_Down.wav" by mickyman5000, Freesound 340684, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Revving_Up.wav" by mickyman5000, Freesound 340685, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Hydraulic_Power_Steering.wav" by mickyman5000, Freesound 340686, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Moving.wav" by mickyman5000, Freesound 340687, http://creativecommons.org/publicdomain/zero/1.0/
+- "Roulement01.aiff" by cahen, Freesound 191175, http://creativecommons.org/licenses/by/3.0/
+- "21_500_Distant.wav" by Chippy569, Freesound 162514, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Working_1.wav" by mickyman5000, Freesound 340693, http://creativecommons.org/publicdomain/zero/1.0/
+- "Laser_Machine_Diagonal_Shift_2.wav" by mickyman5000, Freesound 340696, http://creativecommons.org/publicdomain/zero/1.0/
+- "Zetor_6945_Engine_Very_Low_Rev.wav" by mickyman5000, Freesound 340699, http://creativecommons.org/publicdomain/zero/1.0/
+- "Zetor_6945_Engine_Low_Rev_Loop.wav" by mickyman5000, Freesound 340700, http://creativecommons.org/publicdomain/zero/1.0/
+- "Zetor_6945_Engine_Low_Rev.wav" by mickyman5000, Freesound 340701, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine 1" by Jagadamba, Freesound 387807, http://creativecommons.org/licenses/by/3.0/
+- "Zetor_6945_Start_Dry.wav" by mickyman5000, Freesound 340704, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Stop.wav" by mickyman5000, Freesound 340705, http://creativecommons.org/publicdomain/zero/1.0/
+- "Forklift_Engine_Turning_Reverse_Mode.wav" by mickyman5000, Freesound 340707, http://creativecommons.org/publicdomain/zero/1.0/
+- "Hand_Crane.wav" by mickyman5000, Freesound 340708, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine 8 Spin Cycle 2" by Jagadamba, Freesound 387812, http://creativecommons.org/licenses/by/3.0/
+- "Washing Machine 8 Spin Cycle" by Jagadamba, Freesound 387813, http://creativecommons.org/licenses/by/3.0/
+- "Washing Machine 9 Drain 2" by Jagadamba, Freesound 387814, http://creativecommons.org/licenses/by/3.0/
+- "JCB_Bucket_Maxed_Out_1.wav" by mickyman5000, Freesound 340712, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Maxed_Out_2.wav" by mickyman5000, Freesound 340713, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Moving.wav" by mickyman5000, Freesound 340714, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine 10 Wash Cycle 2" by Jagadamba, Freesound 387817, http://creativecommons.org/licenses/by/3.0/
+- "Zetor_6945_Engine_Extreme_Low_Rev_to_Stop.wav" by mickyman5000, Freesound 340716, http://creativecommons.org/publicdomain/zero/1.0/
+- "Power_Hose_Gen_Turn_On.wav" by mickyman5000, Freesound 340717, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washer Wash (loop).wav" by DanaMac, Freesound 146158, http://creativecommons.org/licenses/by/3.0/
+- "Truck_Engine_Turning_Over.wav" by mickyman5000, Freesound 340720, http://creativecommons.org/publicdomain/zero/1.0/
+- "Zetor_6945_Dry_Start_Stop.wav" by mickyman5000, Freesound 340722, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Rev_Twice.wav" by mickyman5000, Freesound 340724, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Medium_Revs_Inside_Cab_2.wav" by mickyman5000, Freesound 340725, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Medium_Revs_Inside_Cab.wav" by mickyman5000, Freesound 340726, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_Low_Revs.wav" by mickyman5000, Freesound 340727, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Engine_High_Revs.wav" by mickyman5000, Freesound 340728, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Shaking.wav" by mickyman5000, Freesound 340729, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Rotating_3.wav" by mickyman5000, Freesound 340730, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Rotating_2.wav" by mickyman5000, Freesound 340731, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Rotating_1.wav" by mickyman5000, Freesound 340732, http://creativecommons.org/publicdomain/zero/1.0/
+- "JCB_Bucket_Rattling.wav" by mickyman5000, Freesound 340733, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine Close Perspective.wav" by GreekIrish, Freesound 254714, http://creativecommons.org/publicdomain/zero/1.0/
+- "sdrsopen.wav" by mickmon, Freesound 176904, http://creativecommons.org/licenses/by/3.0/
+- "Moped driving by" by Bradovic, Freesound 166717, http://creativecommons.org/publicdomain/zero/1.0/
+- "Moped.WAV" by Lydkulisse, Freesound 168768, http://creativecommons.org/licenses/by/3.0/
+- "noisy.scooter.20050813.mp3" by dobroide, Freesound 6989, http://creativecommons.org/licenses/by/3.0/
+- "scooter.DS70P.mp3" by dobroide, Freesound 6990, http://creativecommons.org/licenses/by/3.0/
+- "hi1 - hi1.wav" by Omega9, Freesound 267087, http://creativecommons.org/licenses/by/3.0/
+- "car start .aif" by plamdi1, Freesound 95056, http://creativecommons.org/publicdomain/zero/1.0/
+- "CarDriveInternalLoop02.wav" by Otakua, Freesound 217977, http://creativecommons.org/licenses/by/3.0/
+- "CarDriveInternalLoop01.wav" by Otakua, Freesound 217978, http://creativecommons.org/licenses/by/3.0/
+- "CarIdle-DriveInternal01.wav" by Otakua, Freesound 217981, http://creativecommons.org/licenses/by/3.0/
+- "laundry.mp3" by peteloe, Freesound 205694, http://creativecommons.org/publicdomain/zero/1.0/
+- "S010_Engine_Idle_Mono.wav" by Pól, Freesound 385929, http://creativecommons.org/publicdomain/zero/1.0/
+- "S009_Engine_Low_Rev_Mono.wav" by Pól, Freesound 385930, http://creativecommons.org/publicdomain/zero/1.0/
+- "S008_Engine_Medium_Rev_Mono.wav" by Pól, Freesound 385931, http://creativecommons.org/publicdomain/zero/1.0/
+- "S007_Engine_High_Rev_Mono.wav" by Pól, Freesound 385932, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine" by primeval_polypod, Freesound 158631, http://creativecommons.org/licenses/by/3.0/
+- "electricengine.wav" by NoiseCollector, Freesound 107451, http://creativecommons.org/licenses/by/3.0/
+- "cleaning ends" by voho, Freesound 320474, http://creativecommons.org/publicdomain/zero/1.0/
+- "Mopednoise.mp3" by Izkhanilov, Freesound 160737, http://creativecommons.org/publicdomain/zero/1.0/
+- "sewing_machine.wav" by j1987, Freesound 72674, http://creativecommons.org/publicdomain/zero/1.0/
+- "bobbin.wav" by Corsica_S, Freesound 70637, http://creativecommons.org/licenses/by/3.0/
+- "Car engine idle" by RAPTOR15, Freesound 349170, http://creativecommons.org/publicdomain/zero/1.0/
+- "Sewing machine" by tutenchwimse, Freesound 410616, http://creativecommons.org/publicdomain/zero/1.0/
+- "Sewing machine" by Jagadamba, Freesound 257021, http://creativecommons.org/licenses/by/3.0/
+- "Sewing machine sound processed" by Jagadamba, Freesound 257024, http://creativecommons.org/licenses/by/3.0/
+- "Sewing machine sound processed" by Jagadamba, Freesound 257026, http://creativecommons.org/licenses/by/3.0/
+- "drag race cars 1.wav" by confusion_music, Freesound 103434, http://creativecommons.org/licenses/by/3.0/
+- "bathroom vent at work 5" by ChrisReierson, Freesound 384021, http://creativecommons.org/licenses/by/3.0/
+- "WashingMachine-drain&glug.wav" by elankford, Freesound 52259, http://creativecommons.org/licenses/by/3.0/
+- "WashingMachine-spinningDown.wav" by elankford, Freesound 52260, http://creativecommons.org/licenses/by/3.0/
+- "dishwasher1.wav" by jjdeprisco, Freesound 265255, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 07 EncMot 3.wav" by rfhache, Freesound 44086, http://creativecommons.org/licenses/by/3.0/
+- "car engine.wav" by pmartinez13, Freesound 250942, http://creativecommons.org/licenses/by/3.0/
+- "BC kitchen appliance.wav" by cmusounddesign, Freesound 119891, http://creativecommons.org/licenses/by/3.0/
+- "mowing_machine.mp3" by Taira Komori, Freesound 212068, http://creativecommons.org/licenses/by/3.0/
+- "H5_washing-machine.mp3" by Iamgiorgio, Freesound 371816, http://creativecommons.org/publicdomain/zero/1.0/
+- "PassingMoped01.wav" by Pingel, Freesound 3185, http://creativecommons.org/publicdomain/zero/1.0/
+- "washing machine Moderate Spin .wav" by afnan808, Freesound 384116, http://creativecommons.org/publicdomain/zero/1.0/
+- "I8_dryer.mp3" by Iamgiorgio, Freesound 371829, http://creativecommons.org/publicdomain/zero/1.0/
+- "washing machine Slow Spin .wav" by afnan808, Freesound 384119, http://creativecommons.org/publicdomain/zero/1.0/
+- "washingmachine.wav" by echobones, Freesound 238712, http://creativecommons.org/publicdomain/zero/1.0/
+- "washing machine rinse .wav" by afnan808, Freesound 384121, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine.wav" by Eponn, Freesound 421001, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing_machine1.mp3" by Taira Komori, Freesound 212107, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 07 1lap.wav" by rfhache, Freesound 44223, http://creativecommons.org/licenses/by/3.0/
+- "Washing Machine.wav" by ecfike, Freesound 183489, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine stop 01.wav" by michael_kur95, Freesound 332997, http://creativecommons.org/licenses/by/3.0/
+- "WasherEndofRestCycleStartFill-WashCycle.wav" by tiredoldwhiteman, Freesound 87246, http://creativecommons.org/licenses/by/3.0/
+- "WasherEndofSpinCycleStartFillCycle.wav" by tiredoldwhiteman, Freesound 87247, http://creativecommons.org/licenses/by/3.0/
+- "WasherEndofSpinCycleStartRestCycle.wav" by tiredoldwhiteman, Freesound 87248, http://creativecommons.org/licenses/by/3.0/
+- "WasherSpinCycle.wav" by tiredoldwhiteman, Freesound 87250, http://creativecommons.org/licenses/by/3.0/
+- "sewing-longrun-2.wav" by sukaton, Freesound 60640, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing machine.wav" by UKEPHT, Freesound 204001, http://creativecommons.org/publicdomain/zero/1.0/
+- "RFX_Panned Right to Left Car.wav" by willybilly1984, Freesound 345337, http://creativecommons.org/licenses/by/3.0/
+- "Citroën C-Crosser - engine starting (Zoom H6)" by PolecatMan, Freesound 259328, http://creativecommons.org/licenses/by/3.0/
+- "WashingMachineSpinningHigher.WAV" by hansfbaier, Freesound 351505, http://creativecommons.org/publicdomain/zero/1.0/
+- "Seamstress' Round Knife Cutter.wav" by jakobthiesen, Freesound 132385, http://creativecommons.org/licenses/by/3.0/
+- "Roul02.aiff" by cahen, Freesound 191173, http://creativecommons.org/licenses/by/3.0/
+- "Electronic_Gate_Open_02.wav" by RSilveira_88, Freesound 216373, http://creativecommons.org/licenses/by/3.0/
+- "Roul01.aiff" by cahen, Freesound 191174, http://creativecommons.org/licenses/by/3.0/
+- "Mower_starting.wav" by RSilveira_88, Freesound 216375, http://creativecommons.org/licenses/by/3.0/
+- "delphis SUZI COLD START LOOP #120.wav" by delphidebrain, Freesound 54586, http://creativecommons.org/licenses/by/3.0/
+- "Mower_loop_full_speed.wav" by RSilveira_88, Freesound 216378, http://creativecommons.org/licenses/by/3.0/
+- "Rotary_Lawnmower_Long.wav" by MegMc, Freesound 97595, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine Running 2.wav" by kingsrow, Freesound 181565, http://creativecommons.org/publicdomain/zero/1.0/
+- "Rotary_Lawnmower_Short.wav" by MegMc, Freesound 97596, http://creativecommons.org/publicdomain/zero/1.0/
+- "Mower_loop_slow_speed.wav" by RSilveira_88, Freesound 216381, http://creativecommons.org/licenses/by/3.0/
+- "Mower_loop_mid_speed.wav" by RSilveira_88, Freesound 216382, http://creativecommons.org/licenses/by/3.0/
+- "Getting Into Car and Driving Away.wav" by kingsrow, Freesound 181569, http://creativecommons.org/publicdomain/zero/1.0/
+- "heating system" by Bastard Fish, Freesound 326986, http://creativecommons.org/publicdomain/zero/1.0/
+- "20101230_passing.motorcycle.wav" by dobroide, Freesound 111948, http://creativecommons.org/licenses/by/3.0/
+- "20101230_passing.scooter.fast.wav" by dobroide, Freesound 111949, http://creativecommons.org/licenses/by/3.0/
+- "WashingMachine_Spin.wav" by Konamiuss, Freesound 28014, http://creativecommons.org/publicdomain/zero/1.0/
+- "Mower_Close_Startup_Idle_Shutoff" by KieranKeegan, Freesound 431478, http://creativecommons.org/publicdomain/zero/1.0/
+- "dishwasher glitch" by prodepha, Freesound 339335, http://creativecommons.org/publicdomain/zero/1.0/
+- "Turning off engine" by enric592, Freesound 185744, http://creativecommons.org/licenses/by/3.0/
+- "Drag Race 4 (C).wav" by confusion_music, Freesound 189877, http://creativecommons.org/licenses/by/3.0/
+- "sowing machine gritty loop.wav" by Anton, Freesound 13764, http://creativecommons.org/licenses/by/3.0/
+- "Car Engine, Exterior, B.wav" by InspectorJ, Freesound 345557, http://creativecommons.org/licenses/by/3.0/
+- "Car, Engine Off, A.wav" by InspectorJ, Freesound 345559, http://creativecommons.org/licenses/by/3.0/
+- "Whirr_industrial_2.WAV" by Adam_N, Freesound 148957, http://creativecommons.org/publicdomain/zero/1.0/
+- "13FMikovaA_jawa nechce chytnout.wav" by 13FPanska_Mikova_Adela, Freesound 378342, http://creativecommons.org/publicdomain/zero/1.0/
+- "Computer Hum.mp3" by bmusic92, Freesound 232935, http://creativecommons.org/publicdomain/zero/1.0/
+- "13FMikovaA_simson motor.wav" by 13FPanska_Mikova_Adela, Freesound 378349, http://creativecommons.org/publicdomain/zero/1.0/
+- "carstartfootsteps10.wav" by WIM, Freesound 17911, http://creativecommons.org/licenses/by/3.0/
+- "Elevaror #1" by namikiri, Freesound 433662, http://creativecommons.org/licenses/by/3.0/
+- "Elevator #4.2" by namikiri, Freesound 433666, http://creativecommons.org/licenses/by/3.0/
+- "ClothesDryer1.wav" by MaudeCat, Freesound 257541, http://creativecommons.org/publicdomain/zero/1.0/
+- "ClothesDryer2.wav" by MaudeCat, Freesound 257542, http://creativecommons.org/publicdomain/zero/1.0/
+- "Stationary truck.wav" by 238310, Freesound 370189, http://creativecommons.org/publicdomain/zero/1.0/
+- "A small sewing factory across a street in Sri Lanka" by florianreichelt, Freesound 423448, http://creativecommons.org/publicdomain/zero/1.0/
+- "cub_cadet.wav" by Corsica_S, Freesound 106013, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw" by Hard3eat, Freesound 351775, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine-idle.wav" by gthall, Freesound 222804, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine-idle-2.wav" by gthall, Freesound 222805, http://creativecommons.org/publicdomain/zero/1.0/
+- "pull-start-shutoff.wav" by gthall, Freesound 222807, http://creativecommons.org/publicdomain/zero/1.0/
+- "pull-start-idleup.wav" by gthall, Freesound 222808, http://creativecommons.org/publicdomain/zero/1.0/
+- "Robotic footstep" by Tristan_Lohengrin, Freesound 251485, http://creativecommons.org/licenses/by/3.0/
+- "washingmachine.wav" by plingativator, Freesound 114283, http://creativecommons.org/licenses/by/3.0/
+- "washingmachine2.wav" by plingativator, Freesound 114284, http://creativecommons.org/licenses/by/3.0/
+- "washingmachine3.wav" by plingativator, Freesound 114285, http://creativecommons.org/licenses/by/3.0/
+- "washingmachine4.wav" by plingativator, Freesound 114286, http://creativecommons.org/licenses/by/3.0/
+- "Tank Engine Loop.flac" by qubodup, Freesound 200303, http://creativecommons.org/licenses/by/3.0/
+- "washingmachine5.wav" by plingativator, Freesound 114287, http://creativecommons.org/licenses/by/3.0/
+- "Engine On Fiat Panda 2007 Internal 02.wav" by GiovanniProvenzale, Freesound 237170, http://creativecommons.org/licenses/by/3.0/
+- "chainsaw gas big engine start high rpms mono.wav" by Soundholder, Freesound 425588, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw Cut.wav" by Stefan021, Freesound 431739, http://creativecommons.org/publicdomain/zero/1.0/
+- "8 Chainsaw Pulls.wav" by Stefan021, Freesound 431740, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chainsaw - Pull to Start and Run.wav" by Stefan021, Freesound 431742, http://creativecommons.org/publicdomain/zero/1.0/
+- "Moto on_01.wav" by ElementRS2, Freesound 343688, http://creativecommons.org/licenses/by/3.0/
+- "Aug_24_2014-003.wav" by OneBigEye52, Freesound 245392, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine Shutdown" by theyoungphilosopher, Freesound 157335, http://creativecommons.org/publicdomain/zero/1.0/
+- "HOUSEHOLD-FRIDGE-Whirlpool-brand fridge cooling, opening and closing fridge door_001.wav" by JoniHeinonen, Freesound 237212, http://creativecommons.org/licenses/by/3.0/
+- "toycarwheels.wav" by hookhead, Freesound 16031, http://creativecommons.org/publicdomain/zero/1.0/
+- "bread-maker.wav" by kwahmah_02, Freesound 245413, http://creativecommons.org/licenses/by/3.0/
+- "FRENATA MOTORINO.WAV" by lollosound, Freesound 124597, http://creativecommons.org/publicdomain/zero/1.0/
+- "AMB-Fridge-Idle-03.wav" by D W, Freesound 145084, http://creativecommons.org/licenses/by/3.0/
+- "AMB-Fridge-Idle-01.wav" by D W, Freesound 145086, http://creativecommons.org/licenses/by/3.0/
+- "HST Idle Low.mp3" by the_bloke33, Freesound 44735, http://creativecommons.org/licenses/by/3.0/
+- "Lawn Mower.wav" by Roulaine, Freesound 267973, http://creativecommons.org/licenses/by/3.0/
+- "Motor Engine 2" by Terry93D, Freesound 343765, http://creativecommons.org/publicdomain/zero/1.0/
+- "Moped" by thecityrings, Freesound 155396, http://creativecommons.org/licenses/by/3.0/
+- "DN KP - bench  Drill machine 08" by pishpirika, Freesound 165640, http://creativecommons.org/licenses/by/3.0/
+- "DN KP - bench  Drill machine 05" by pishpirika, Freesound 165641, http://creativecommons.org/licenses/by/3.0/
+- "DN KP - bench  Drill machine 04" by pishpirika, Freesound 165642, http://creativecommons.org/licenses/by/3.0/
+- "DN KP -  bench Drill machine 09" by pishpirika, Freesound 165644, http://creativecommons.org/licenses/by/3.0/
+- "ghost_yacht.wav" by suonidigenova, Freesound 55055, http://creativecommons.org/publicdomain/zero/1.0/
+- "DN KP - hand drill 02" by pishpirika, Freesound 165648, http://creativecommons.org/licenses/by/3.0/
+- "Trying to start a pushmower.flac" by CGEffex, Freesound 93965, http://creativecommons.org/licenses/by/3.0/
+- "17.wav" by adcbicycle, Freesound 14104, http://creativecommons.org/publicdomain/zero/1.0/
+- "02-motor 2-170512_1016 render 002.wav" by Gaulish27, Freesound 392987, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine; rumble" by Australopithecusman, Freesound 388899, http://creativecommons.org/licenses/by/3.0/
+- "30.wav" by adcbicycle, Freesound 14117, http://creativecommons.org/publicdomain/zero/1.0/
+- "31.wav" by adcbicycle, Freesound 14118, http://creativecommons.org/publicdomain/zero/1.0/
+- "03_Renault_duster_Engine_strarts_inside_keys.wav" by semenov_nick, Freesound 380716, http://creativecommons.org/publicdomain/zero/1.0/
+- "02_Renault_duster_Exaust_engine_rising.wav" by semenov_nick, Freesound 380717, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing machine" by michorvath, Freesound 386889, http://creativecommons.org/publicdomain/zero/1.0/
+- "Retro Fridge" by Snake16547, Freesound 433998, http://creativecommons.org/publicdomain/zero/1.0/
+- "0101 DVW500_int_idle.wav" by blaukreuz, Freesound 91986, http://creativecommons.org/publicdomain/zero/1.0/
+- "Starting and turning off lawnmower OWI.wav" by DavidFrbr, Freesound 327513, http://creativecommons.org/publicdomain/zero/1.0/
+- "Refrigerator Hum" by p0lter, Freesound 413566, http://creativecommons.org/publicdomain/zero/1.0/
+- "chainsaw wont start.wav" by Kyster, Freesound 118659, http://creativecommons.org/licenses/by/3.0/
+- "car_in_turn.wav" by EleniKlElen, Freesound 380805, http://creativecommons.org/publicdomain/zero/1.0/
+- "Volkswagen Golf II 1.6 Diesel Exterior Brake Tyres Friction Medium Mono.wav" by Soundholder, Freesound 425861, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw_2.WAV" by ivolipa, Freesound 345994, http://creativecommons.org/publicdomain/zero/1.0/
+- "drilling 7k.flac" by toiletrolltube, Freesound 180129, http://creativecommons.org/publicdomain/zero/1.0/
+- "Exterior_Chainsaw_Idle.wav" by DJillcom, Freesound 157610, http://creativecommons.org/publicdomain/zero/1.0/
+- "sewing machine FAR.wav" by temawas, Freesound 133044, http://creativecommons.org/publicdomain/zero/1.0/
+- "sewing machine.wav" by temawas, Freesound 133048, http://creativecommons.org/publicdomain/zero/1.0/
+- "Bathroom Set Noise.wav" by RutgerMuller, Freesound 51128, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric Toothbrush" by gmarchisio, Freesound 167874, http://creativecommons.org/publicdomain/zero/1.0/
+- "Estlack_mower_runs_out_of_gas.aif" by estlacksensory, Freesound 118727, http://creativecommons.org/licenses/by/3.0/
+- "Estlack_mower_start_leaves_voices.aif" by estlacksensory, Freesound 118728, http://creativecommons.org/licenses/by/3.0/
+- "Estlack_mower_startup.aif" by estlacksensory, Freesound 118729, http://creativecommons.org/licenses/by/3.0/
+- "Napoli_Scooter Honda @250_Violin.aif" by kontest1, Freesound 118744, http://creativecommons.org/licenses/by/3.0/
+- "Drillpress running  drilling hole in wood smooth gently single hole with emphisis on drilling" by stiffman, Freesound 382953, http://creativecommons.org/licenses/by/3.0/
+- "carr_neutro.wav" by anez, Freesound 403454, http://creativecommons.org/licenses/by/3.0/
+- "Pouring coffee" by Maajora, Freesound 432775, http://creativecommons.org/publicdomain/zero/1.0/
+- "Freezer hum.wav" by NHumphrey, Freesound 200978, http://creativecommons.org/publicdomain/zero/1.0/
+- "Refridgerator hum.wav" by NHumphrey, Freesound 200979, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing machine 2" by Cigaro30, Freesound 420938, http://creativecommons.org/licenses/by/3.0/
+- "Washing machine 1" by Cigaro30, Freesound 420940, http://creativecommons.org/licenses/by/3.0/
+- "filling a glass with water.wav" by NickOxytocin, Freesound 347918, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_Driveby_Ford Fiesta_Puddles-Mud-Gravel.wav" by omnisounddesign, Freesound 336847, http://creativecommons.org/licenses/by/3.0/
+- "water pour into glass_near_nm.wav" by theneedle.tv, Freesound 316686, http://creativecommons.org/publicdomain/zero/1.0/
+- "Water pour into glass_far.wav" by theneedle.tv, Freesound 316687, http://creativecommons.org/publicdomain/zero/1.0/
+- "CPI Scooter Fast Start and acceleration.wav" by loljames, Freesound 97159, http://creativecommons.org/licenses/by/3.0/
+- "outside, lawnmower ambient (wind)_.wav" by bushi3593, Freesound 215992, http://creativecommons.org/publicdomain/zero/1.0/
+- "VentilationShaft.wav" by thegreenguerilla, Freesound 164309, http://creativecommons.org/licenses/by/3.0/
+- "Buzzing old fridge" by draftcraft, Freesound 434344, http://creativecommons.org/publicdomain/zero/1.0/
+- "chainsaw_revving.flac" by Philadelphus, Freesound 402752, http://creativecommons.org/publicdomain/zero/1.0/
+- "WashingMachine.wav" by timdrussell, Freesound 51839, http://creativecommons.org/licenses/by/3.0/
+- "Car race, Nordschleife, VLN, single car passing by" by Dominik_W, Freesound 350674, http://creativecommons.org/publicdomain/zero/1.0/
+- "Appliance - refrigerator running.wav" by jodybruchon, Freesound 433860, http://creativecommons.org/publicdomain/zero/1.0/
+- "MERCEDES passing medium speed.wav" by addiofbaddi, Freesound 241721, http://creativecommons.org/publicdomain/zero/1.0/
+- "MERCEDES passing slow.wav" by addiofbaddi, Freesound 241724, http://creativecommons.org/publicdomain/zero/1.0/
+- "Cars passing sample.mp3" by DinoKid, Freesound 164948, http://creativecommons.org/publicdomain/zero/1.0/
+- "Cars Passing By 01.wav" by DCPoke, Freesound 387991, http://creativecommons.org/publicdomain/zero/1.0/
+- "traffic pass by close.wav" by memuse, Freesound 280204, http://creativecommons.org/publicdomain/zero/1.0/
+- "Strong Wind and Moving Cars" by Meepalicious, Freesound 244807, http://creativecommons.org/licenses/by/3.0/
+- "Street.wav" by 3dm0nd_M, Freesound 380029, http://creativecommons.org/publicdomain/zero/1.0/
+- "NYC Manhole Cover.wav" by sjpicket2, Freesound 360843, http://creativecommons.org/licenses/by/3.0/
+- "City sound" by nikviolinist97, Freesound 394913, http://creativecommons.org/publicdomain/zero/1.0/
+- "Construction site with a tractor" by antique98, Freesound 160679, http://creativecommons.org/publicdomain/zero/1.0/
+- "Fast Traffic on the Highway" by antique98, Freesound 160684, http://creativecommons.org/publicdomain/zero/1.0/
+- "TRANSPORTATION CAR PASS BY 01.wav" by sengjinn, Freesound 176215, http://creativecommons.org/publicdomain/zero/1.0/
+- "Cars Passing.wav" by JohnnyBeCrafty, Freesound 254788, http://creativecommons.org/licenses/by/3.0/
+- "CAR PASS, Volkswagen Golf,  Medium speed, left to right, on gritty country road.wav" by Uganda, Freesound 39120, http://creativecommons.org/publicdomain/zero/1.0/
+- "single racing car passing by @ Nuerburg Ring.mp3" by csmitty, Freesound 265992, http://creativecommons.org/publicdomain/zero/1.0/
+- "Passing car.WAV" by shettynikhil03, Freesound 342114, http://creativecommons.org/licenses/by/3.0/
+- "Car Passing Suburb" by robotjay, Freesound 275164, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car passing" by _jack, Freesound 223476, http://creativecommons.org/publicdomain/zero/1.0/
+- "car pass me by.wav" by Zbyhek, Freesound 167485, http://creativecommons.org/licenses/by/3.0/
+- "thunder.wav" by ullsokk, Freesound 253763, http://creativecommons.org/publicdomain/zero/1.0/
+- "Mini Van Drive-by.wav" by djtiii, Freesound 345761, http://creativecommons.org/publicdomain/zero/1.0/
+- "car soundz.wav" by Vesperia94, Freesound 380801, http://creativecommons.org/publicdomain/zero/1.0/
+- "Fridge_running.wav" by salnier, Freesound 322946, http://creativecommons.org/licenses/by/3.0/
+- "Nordschleife_Vorkriegsrennwagen_1.wav" by jungh001, Freesound 170992, http://creativecommons.org/publicdomain/zero/1.0/
+- "TC.Salta.08.RevvingUp.GuilleOrtelli.wav" by rfhache, Freesound 59444, http://creativecommons.org/licenses/by/3.0/
+- "TC.Salta.08.RevvingUp.PatoDiPalma.wav" by rfhache, Freesound 59446, http://creativecommons.org/licenses/by/3.0/
+- "car taking off.wav" by gacain, Freesound 368083, http://creativecommons.org/licenses/by/3.0/
+- "Nissan Maxima burnout (04-25-2009).wav" by audible-edge, Freesound 71740, http://creativecommons.org/licenses/by/3.0/
+- "SFX_Car_Engine_Inside_Start.wav" by GiocoSound, Freesound 401554, http://creativecommons.org/publicdomain/zero/1.0/
+- "SFX_Car_Engine_Outside_Start.wav" by GiocoSound, Freesound 401558, http://creativecommons.org/publicdomain/zero/1.0/
+- "Nastartovani auta zevnitr.wav" by 13FPanska_Stewart_Gerron, Freesound 379032, http://creativecommons.org/publicdomain/zero/1.0/
+- "car_idle_ext_loop.wav" by AndrewAlexander, Freesound 369054, http://creativecommons.org/publicdomain/zero/1.0/
+- "car reving muffler 2" by soundman9826, Freesound 410132, http://creativecommons.org/publicdomain/zero/1.0/
+- "car start muffler 2" by soundman9826, Freesound 410135, http://creativecommons.org/publicdomain/zero/1.0/
+- "car start belt side(with wine)" by soundman9826, Freesound 410136, http://creativecommons.org/publicdomain/zero/1.0/
+- "car start 5 feet from engine (open hood)" by soundman9826, Freesound 410137, http://creativecommons.org/publicdomain/zero/1.0/
+- "car start starter side" by soundman9826, Freesound 410139, http://creativecommons.org/publicdomain/zero/1.0/
+- "car start muffler" by soundman9826, Freesound 410140, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine_start.wav" by ReadeOnly, Freesound 186959, http://creativecommons.org/publicdomain/zero/1.0/
+- "17_ShortSweep_Distant.wav" by Chippy569, Freesound 162500, http://creativecommons.org/publicdomain/zero/1.0/
+- "17_ShortSweep_D6.wav" by Chippy569, Freesound 162501, http://creativecommons.org/publicdomain/zero/1.0/
+- "mustang 7.wav" by music.boy, Freesound 205510, http://creativecommons.org/publicdomain/zero/1.0/
+- "23_StartISmall_4062.wav" by Chippy569, Freesound 162523, http://creativecommons.org/publicdomain/zero/1.0/
+- "23_StartBig_Distant.wav" by Chippy569, Freesound 162524, http://creativecommons.org/publicdomain/zero/1.0/
+- "23_StartBig_D6.wav" by Chippy569, Freesound 162525, http://creativecommons.org/publicdomain/zero/1.0/
+- "23_StartBig_4062.wav" by Chippy569, Freesound 162526, http://creativecommons.org/publicdomain/zero/1.0/
+- "23_StartISmall_Distant.wav" by Chippy569, Freesound 162527, http://creativecommons.org/publicdomain/zero/1.0/
+- "23_StartISmall_D6.wav" by Chippy569, Freesound 162528, http://creativecommons.org/publicdomain/zero/1.0/
+- "car startup ignition.wav" by NicoTech, Freesound 404299, http://creativecommons.org/publicdomain/zero/1.0/
+- "startCarMoskwich412.wav" by Zabuhailo, Freesound 173062, http://creativecommons.org/licenses/by/3.0/
+- "Car Ignition, Exterior, A.wav" by InspectorJ, Freesound 338954, http://creativecommons.org/licenses/by/3.0/
+- "Carreving.wav" by mikaelfernstrom, Freesound 68662, http://creativecommons.org/licenses/by/3.0/
+- "Wheel Spin on Gravel.wav" by alexftw123, Freesound 152657, http://creativecommons.org/publicdomain/zero/1.0/
+- "J2_Engine_Start.mp3" by Iamgiorgio, Freesound 371832, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine_Start.wav" by Eponn, Freesound 421000, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Accelerating2" by enric592, Freesound 185726, http://creativecommons.org/licenses/by/3.0/
+- "carstart10.wav" by WIM, Freesound 17910, http://creativecommons.org/licenses/by/3.0/
+- "car_engine_won't start.wav" by KRAFTWERK2K1, Freesound 32416, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Ignition Key - Engine Starting Running 3.wav" by RutgerMuller, Freesound 50896, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Ignition Key - Engine Starting Running Idle 2.wav" by RutgerMuller, Freesound 50898, http://creativecommons.org/publicdomain/zero/1.0/
+- "F1 BR 06 Engine Starts 5.wav" by rfhache, Freesound 44766, http://creativecommons.org/licenses/by/3.0/
+- "MrM_ElantraStarting1.wav" by mrmccormack, Freesound 116600, http://creativecommons.org/publicdomain/zero/1.0/
+- "car-leave-2.wav" by csproductions, Freesound 36830, http://creativecommons.org/publicdomain/zero/1.0/
+- "car-leave-3.wav" by csproductions, Freesound 36831, http://creativecommons.org/publicdomain/zero/1.0/
+- "car-leave-4.wav" by csproductions, Freesound 36832, http://creativecommons.org/publicdomain/zero/1.0/
+- "carstart.wav" by csproductions, Freesound 36836, http://creativecommons.org/publicdomain/zero/1.0/
+- "carstart2.wav" by csproductions, Freesound 36837, http://creativecommons.org/publicdomain/zero/1.0/
+- "M3 accelerate" by ccdff2, Freesound 343369, http://creativecommons.org/licenses/by/3.0/
+- "car idle" by Sevin7, Freesound 269771, http://creativecommons.org/publicdomain/zero/1.0/
+- "car acceleration sequence.aif" by Agonda, Freesound 210582, http://creativecommons.org/licenses/by/3.0/
+- "68 Galaxie tailpipe idle.wav" by acousticmirror, Freesound 49643, http://creativecommons.org/licenses/by/3.0/
+- "idle.wav" by cr4sht3st, Freesound 157142, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine_idle_loop_2.wav" by RichieMcMullen, Freesound 386792, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine_idle_loop_1.wav" by RichieMcMullen, Freesound 386793, http://creativecommons.org/publicdomain/zero/1.0/
+- "Diesel engine start" by Mativve, Freesound 423606, http://creativecommons.org/licenses/by/3.0/
+- "Diesel engine idle" by Mativve, Freesound 423607, http://creativecommons.org/licenses/by/3.0/
+- "Chevette idle,accel,start.wav" by astronaut_13579, Freesound 94710, http://creativecommons.org/licenses/by/3.0/
+- "Vin diesel.m4a" by pedrovb, Freesound 424865, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Engine" by 1histori, Freesound 345925, http://creativecommons.org/licenses/by/3.0/
+- "Truck starting.wav" by danshousestudio, Freesound 328224, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car engine" by XiiiSamples, Freesound 384107, http://creativecommons.org/publicdomain/zero/1.0/
+- "Cars - truck idling and revving.wav" by jodybruchon, Freesound 433866, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car.m4a" by inmelo, Freesound 424743, http://creativecommons.org/publicdomain/zero/1.0/
+- "idle_MITSUBISHI_PAJERO_front_engine.wav" by gladkiy, Freesound 332385, http://creativecommons.org/publicdomain/zero/1.0/
+- "drive_away_FORD_TRANSIT_AMBULANCE.wav" by gladkiy, Freesound 332386, http://creativecommons.org/publicdomain/zero/1.0/
+- "idle_mitsubishi_lancer_exhaust_rear_side.wav" by gladkiy, Freesound 332387, http://creativecommons.org/publicdomain/zero/1.0/
+- "vehicle_holdenssv_ignition_revving&driveoff" by gilly11, Freesound 143601, http://creativecommons.org/licenses/by/3.0/
+- "engine_rev_jump.wav" by RichieMcMullen, Freesound 386801, http://creativecommons.org/publicdomain/zero/1.0/
+- "ATV.mp3" by monkeyman535, Freesound 324331, http://creativecommons.org/licenses/by/3.0/
+- "Volkswagen Golf II 1.6 Diesel Exterior Engine Multiple Gas Pressing Mono.wav" by Soundholder, Freesound 425860, http://creativecommons.org/licenses/by/3.0/
+- "audi a4 allroad 20TFSI exterior drive away accelerating fast following mono NTG3.wav" by Soundholder, Freesound 425383, http://creativecommons.org/licenses/by/3.0/
+- "dune buggy muscle car approach and pass nearby medium speed heavy rev up hill.wav" by kyles, Freesound 413908, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Arriving Idling And Pulling Away" by leonelmail, Freesound 429405, http://creativecommons.org/publicdomain/zero/1.0/
+- "Formula F1 Racing.wav" by monkeyman535, Freesound 400130, http://creativecommons.org/licenses/by/3.0/
+- "engine_idle.wav" by mhad, Freesound 390786, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine idle.wav" by mhad, Freesound 390787, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine_idle.wav" by mhad, Freesound 390788, http://creativecommons.org/publicdomain/zero/1.0/
+- "SFX_Car_Engine_Inside_Idle.wav" by GiocoSound, Freesound 401550, http://creativecommons.org/publicdomain/zero/1.0/
+- "SFX_Car_Engine_Outside_Idle.wav" by GiocoSound, Freesound 401552, http://creativecommons.org/publicdomain/zero/1.0/
+- "BMW 114i E87 Engine Start Idle Off.wav" by Soundholder, Freesound 425493, http://creativecommons.org/licenses/by/3.0/
+- "car_idle.wav" by AndrewAlexander, Freesound 369049, http://creativecommons.org/publicdomain/zero/1.0/
+- "car_idle_loop.wav" by AndrewAlexander, Freesound 369053, http://creativecommons.org/publicdomain/zero/1.0/
+- "Vacuum Cleaner, On Idle Off, Close, A.wav" by InspectorJ, Freesound 430632, http://creativecommons.org/licenses/by/3.0/
+- "shipEngine.ogg" by PhreaKsAccount, Freesound 46504, http://creativecommons.org/licenses/by/3.0/
+- "engine2_idle_loop.wav" by ReadeOnly, Freesound 186939, http://creativecommons.org/publicdomain/zero/1.0/
+- "air_compressor_on_off_short.wav" by StarTowerStudio, Freesound 426817, http://creativecommons.org/publicdomain/zero/1.0/
+- "air_compressor_on_off_long.wav" by StarTowerStudio, Freesound 426818, http://creativecommons.org/publicdomain/zero/1.0/
+- "Streetcar01.wav" by LG, Freesound 14276, http://creativecommons.org/licenses/by/3.0/
+- "Car Engine Start.wav" by tberger2168, Freesound 405322, http://creativecommons.org/publicdomain/zero/1.0/
+- "20170401.2CV.idling.wav" by dobroide, Freesound 387019, http://creativecommons.org/licenses/by/3.0/
+- "20170401.2CV.idling.high.wav" by dobroide, Freesound 387020, http://creativecommons.org/licenses/by/3.0/
+- "car_turning on and off_engine idle rattle_exterior.wav" by sjturia, Freesound 370898, http://creativecommons.org/licenses/by/3.0/
+- "Car engine running 2" by Jagadamba, Freesound 387670, http://creativecommons.org/licenses/by/3.0/
+- "Car engine running 1" by Jagadamba, Freesound 387671, http://creativecommons.org/licenses/by/3.0/
+- "Car engine starting and running" by Jagadamba, Freesound 387674, http://creativecommons.org/licenses/by/3.0/
+- "Car engine stopping" by Jagadamba, Freesound 387675, http://creativecommons.org/licenses/by/3.0/
+- "Car engine running 4" by Jagadamba, Freesound 387676, http://creativecommons.org/licenses/by/3.0/
+- "Car engine running 3" by Jagadamba, Freesound 387677, http://creativecommons.org/licenses/by/3.0/
+- "Car engine idle running" by Jagadamba, Freesound 387679, http://creativecommons.org/licenses/by/3.0/
+- "GeneratorEngine.wav" by thegreenguerilla, Freesound 164306, http://creativecommons.org/licenses/by/3.0/
+- "lr99mclarenrev.mp3" by enginemusic, Freesound 43159, http://creativecommons.org/licenses/by/3.0/
+- "Pro_Mod_idle01.wav" by akdanie, Freesound 264913, http://creativecommons.org/publicdomain/zero/1.0/
+- "Acceleration 2.wav" by biholao, Freesound 370277, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine_One_level_6.wav" by RichieMcMullen, Freesound 386789, http://creativecommons.org/publicdomain/zero/1.0/
+- "IDLE_ENGINE_001.ogg" by pgi, Freesound 216563, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine, motor (loopable)" by Dominik_W, Freesound 398675, http://creativecommons.org/publicdomain/zero/1.0/
+- "river.mp3" by zendry423, Freesound 162442, http://creativecommons.org/publicdomain/zero/1.0/
+- "F1 BR 07 2P MSBraking1turn.wav" by rfhache, Freesound 44289, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 07 InBox Gearing 2.wav" by rfhache, Freesound 44186, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 07 InBox Gearing.wav" by rfhache, Freesound 44187, http://creativecommons.org/licenses/by/3.0/
+- "F1.BR.08.StartPractice.Barrichello.wav" by rfhache, Freesound 101338, http://creativecommons.org/licenses/by/3.0/
+- "F1.BR.06.WhereAreUGuys.wav" by rfhache, Freesound 60073, http://creativecommons.org/licenses/by/3.0/
+- "TC.Salta.08.Trompazoooo.wav" by rfhache, Freesound 59448, http://creativecommons.org/licenses/by/3.0/
+- "TC.Balcarce08..CarRevving.2.wav" by rfhache, Freesound 48990, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 4.wav" by rfhache, Freesound 44765, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.1.1.wav" by rfhache, Freesound 95946, http://creativecommons.org/licenses/by/3.0/
+- "TC.Balcarce08..CarRevving.1.wav" by rfhache, Freesound 48989, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.12.2.wav" by rfhache, Freesound 95953, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.13.wav" by rfhache, Freesound 95954, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.57.2.wav" by rfhache, Freesound 95955, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.7.2.wav" by rfhache, Freesound 95957, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.14.1.wav" by rfhache, Freesound 95959, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.5.1.wav" by rfhache, Freesound 95960, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 3.wav" by rfhache, Freesound 44764, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 2.wav" by rfhache, Freesound 44763, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 6.wav" by rfhache, Freesound 44767, http://creativecommons.org/licenses/by/3.0/
+- "FiaGT.08.PotreroFunes.RedHotBrakes.9.1.wav" by rfhache, Freesound 95958, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 7.wav" by rfhache, Freesound 44768, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 8.wav" by rfhache, Freesound 44769, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts.wav" by rfhache, Freesound 44771, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 9.wav" by rfhache, Freesound 44770, http://creativecommons.org/licenses/by/3.0/
+- "V8 Supercar fly-by" by FFKoenigsegg20012017, Freesound 339136, http://creativecommons.org/publicdomain/zero/1.0/
+- "V8 Supercar Acceleration" by FFKoenigsegg20012017, Freesound 339137, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car About to Pass by Aggressive" by FFKoenigsegg20012017, Freesound 339700, http://creativecommons.org/publicdomain/zero/1.0/
+- "Audi V8 Acceleration Sound" by FFKoenigsegg20012017, Freesound 339703, http://creativecommons.org/publicdomain/zero/1.0/
+- "VALENTIN_Alexis_2015_2016_rotor-underwater.wav" by iut_Paris8, Freesound 345357, http://creativecommons.org/licenses/by/3.0/
+- "tractor-engine-start.wav" by radwoc, Freesound 256808, http://creativecommons.org/publicdomain/zero/1.0/
+- "toyota camry startup better.wav" by vacuumfan7072, Freesound 322552, http://creativecommons.org/publicdomain/zero/1.0/
+- "Motorbike_Start.wav" by RSilveira_88, Freesound 216379, http://creativecommons.org/licenses/by/3.0/
+- "carstart.wav" by jessestephens, Freesound 46918, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car start and drive.mp3" by han1, Freesound 19025, http://creativecommons.org/licenses/by/3.0/
+- "Car Door Open Ignition Star.wav" by alexftw123, Freesound 152658, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine start BMW 320 VG91.wav" by joanfelipsound, Freesound 57939, http://creativecommons.org/publicdomain/zero/1.0/
+- "Spaceship whoosh 1" by steshystesh, Freesound 336740, http://creativecommons.org/licenses/by/3.0/
+- "starting chevy astro without radio" by ebcrosby, Freesound 334437, http://creativecommons.org/licenses/by/3.0/
+- "starting chevy astro with radio" by ebcrosby, Freesound 334438, http://creativecommons.org/licenses/by/3.0/
+- "Broken weedeater.flac" by vacuumfan7072, Freesound 421482, http://creativecommons.org/publicdomain/zero/1.0/
+- "024_House_InsideCarEngineStart.wav" by RicardoFM, Freesound 334954, http://creativecommons.org/licenses/by/3.0/
+- "Broken weedeater 2.flac" by vacuumfan7072, Freesound 421483, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Start" by snakebarney, Freesound 138099, http://creativecommons.org/publicdomain/zero/1.0/
+- "MrM_ElantraStarting2.wav" by mrmccormack, Freesound 116601, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_Start_drive_away.wav" by pillonoise, Freesound 164217, http://creativecommons.org/licenses/by/3.0/
+- "MrM_ElantraStarting3.wav" by mrmccormack, Freesound 116602, http://creativecommons.org/publicdomain/zero/1.0/
+- "DieselCarThrottles.wav" by phenoxy, Freesound 195455, http://creativecommons.org/licenses/by/3.0/
+- "DieselCarThrottles2.wav" by phenoxy, Freesound 195456, http://creativecommons.org/licenses/by/3.0/
+- "Car start" by enric592, Freesound 185740, http://creativecommons.org/licenses/by/3.0/
+- "old car engine start and stop" by hintringer, Freesound 250009, http://creativecommons.org/publicdomain/zero/1.0/
+- "4civic.wav" by jess_pfohl, Freesound 215958, http://creativecommons.org/publicdomain/zero/1.0/
+- "4civic engine.wav" by jess_pfohl, Freesound 215960, http://creativecommons.org/publicdomain/zero/1.0/
+- "audi a4 b8 20tdi engine start neutral mono.wav" by Soundholder, Freesound 425386, http://creativecommons.org/licenses/by/3.0/
+- "citroen xantia winter start" by organicmanpl, Freesound 148398, http://creativecommons.org/publicdomain/zero/1.0/
+- "Woodchipper Start (heavy machine) 02.wav" by cmorris035, Freesound 319152, http://creativecommons.org/publicdomain/zero/1.0/
+- "Hedge Trimmers Rev.wav" by JustinBW, Freesound 79282, http://creativecommons.org/licenses/by/3.0/
+- "Lancer Startup and shut down" by JZProductions, Freesound 147379, http://creativecommons.org/licenses/by/3.0/
+- "renault kangoo 1.6 16v foley keys interior engine turn on and off mono NTG3.wav" by Soundholder, Freesound 425652, http://creativecommons.org/licenses/by/3.0/
+- "Lawn Mower Electric False Start 01.wav" by JustinBW, Freesound 79286, http://creativecommons.org/licenses/by/3.0/
+- "Lawn Mower Electric False Start 02.wav" by JustinBW, Freesound 79287, http://creativecommons.org/licenses/by/3.0/
+- "Start Engine.wav" by henrique85n, Freesound 160442, http://creativecommons.org/licenses/by/3.0/
+- "VW Touareg" by Diramus, Freesound 351421, http://creativecommons.org/publicdomain/zero/1.0/
+- "piranha_start.wav" by granconill, Freesound 156358, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car engine start up running and turning off.wav" by partykus2, Freesound 425158, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_Start_Drive_1.wav" by Duesenbert, Freesound 404430, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_Start_Drive_2.wav" by Duesenbert, Freesound 404431, http://creativecommons.org/publicdomain/zero/1.0/
+- "starrt motoru.wav" by 13GPanska_Sekera_Krystof, Freesound 377298, http://creativecommons.org/publicdomain/zero/1.0/
+- "ZOOM0066.MP3" by u92983, Freesound 274142, http://creativecommons.org/licenses/by/3.0/
+- "ZOOM0067.MP3" by u92983, Freesound 274141, http://creativecommons.org/licenses/by/3.0/
+- "Motorcycle Start Engine.wav" by spenceomatic, Freesound 119774, http://creativecommons.org/publicdomain/zero/1.0/
+- "StartingPowerWasher.wav" by CLaforet, Freesound 434660, http://creativecommons.org/publicdomain/zero/1.0/
+- "R05_0305.mp3" by Omar Alvarado, Freesound 199675, http://creativecommons.org/licenses/by/3.0/
+- "Distant Motorbike.wav" by gowers, Freesound 131591, http://creativecommons.org/publicdomain/zero/1.0/
+- "car revving muffler" by soundman9826, Freesound 410131, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car motor engine" by bloodymilk, Freesound 386554, http://creativecommons.org/publicdomain/zero/1.0/
+- "engine revving starter side" by soundman9826, Freesound 410143, http://creativecommons.org/publicdomain/zero/1.0/
+- "Porsche.MP3" by mmplisskin, Freesound 90404, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car acceleration.mp3" by han1, Freesound 19024, http://creativecommons.org/licenses/by/3.0/
+- "engine3_up.wav" by ReadeOnly, Freesound 186960, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Acceleration Drive By.wav" by alexftw123, Freesound 152660, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Acceleration Inside Car.wav" by alexftw123, Freesound 152661, http://creativecommons.org/publicdomain/zero/1.0/
+- "WAR-TANK, LEOPARD-ACCELERATION, TURBO-Leopard 2A4 engine acceleration, close by-0002.wav" by JoniHeinonen, Freesound 161886, http://creativecommons.org/licenses/by/3.0/
+- "F1.BR.08.Porsche.2.044.wav" by rfhache, Freesound 62932, http://creativecommons.org/licenses/by/3.0/
+- "Diesel Car Star Rev Stop.mp3" by the_bloke33, Freesound 75362, http://creativecommons.org/licenses/by/3.0/
+- "F1.BR.08.Porsche.2A.035.wav" by rfhache, Freesound 62933, http://creativecommons.org/licenses/by/3.0/
+- "motor.wav" by gnuoctathorpe, Freesound 386948, http://creativecommons.org/publicdomain/zero/1.0/
+- "basscapes_Enginamotorbass.wav" by suonho, Freesound 58760, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw_Rev_Up.wav" by mickyman5000, Freesound 340623, http://creativecommons.org/publicdomain/zero/1.0/
+- "F1.BR.08.Porsche.3.044.wav" by rfhache, Freesound 62934, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw_Single_Rev_to_Idle.wav" by mickyman5000, Freesound 340628, http://creativecommons.org/publicdomain/zero/1.0/
+- "car_accelerate.wav" by AndrewAlexander, Freesound 369048, http://creativecommons.org/publicdomain/zero/1.0/
+- "F1 BR 07 VP Massa 96kh.wav" by rfhache, Freesound 44189, http://creativecommons.org/licenses/by/3.0/
+- "Engine_2.wav" by TheEarthCollective, Freesound 428457, http://creativecommons.org/publicdomain/zero/1.0/
+- "Engine_11.wav" by TheEarthCollective, Freesound 428459, http://creativecommons.org/publicdomain/zero/1.0/
+- "renault kangoo 1.6 16v onboard engine gas pressing on idle mono 4061.wav" by Soundholder, Freesound 425656, http://creativecommons.org/licenses/by/3.0/
+- "Acceleration Sweep - 4062.wav" by Chippy569, Freesound 162499, http://creativecommons.org/publicdomain/zero/1.0/
+- "lambo rev.mp3" by cheesepuff, Freesound 112076, http://creativecommons.org/publicdomain/zero/1.0/
+- "dune buggy pass nearby with sharp rev +tourist voices.wav" by kyles, Freesound 413904, http://creativecommons.org/publicdomain/zero/1.0/
+- "F1.BR.08.Porsche.1.040.wav" by rfhache, Freesound 62931, http://creativecommons.org/licenses/by/3.0/
+- "F1 BR 06 Engine Starts 10.wav" by rfhache, Freesound 44762, http://creativecommons.org/licenses/by/3.0/
+- "Zetor_6945_Start_High_Rev.wav" by mickyman5000, Freesound 340703, http://creativecommons.org/publicdomain/zero/1.0/
+- "room.mp3" by cs272, Freesound 77036, http://creativecommons.org/licenses/by/3.0/
+- "Big Block V8 Rev.mp3" by Henaway, Freesound 127980, http://creativecommons.org/publicdomain/zero/1.0/
+- "Big Block V8 Rev 2.mp3" by Henaway, Freesound 127981, http://creativecommons.org/publicdomain/zero/1.0/
+- "vehicle_holdenssv_ignition_driveoff" by gilly11, Freesound 143602, http://creativecommons.org/licenses/by/3.0/
+- "imscared.wav" by vacuumfan7072, Freesound 322550, http://creativecommons.org/publicdomain/zero/1.0/
+- "peugot 206 car interior accelerate acceleration aggressively" by jorickhoofd, Freesound 176639, http://creativecommons.org/licenses/by/3.0/
+- "traffic_control.wav" by Heigh-hoo, Freesound 28165, http://creativecommons.org/publicdomain/zero/1.0/
+- "Reverse car.wav" by thiagoriedel, Freesound 342656, http://creativecommons.org/licenses/by/3.0/
+- "small van.wav" by cognito perceptu, Freesound 87275, http://creativecommons.org/publicdomain/zero/1.0/
+- "inside a car  i'm on the right seat.wav" by Nkzdra, Freesound 347964, http://creativecommons.org/licenses/by/3.0/
+- "Class Drive By.wav" by mffm, Freesound 235962, http://creativecommons.org/publicdomain/zero/1.0/
+- "Hover vehicle rev loop" by MickBoere, Freesound 348856, http://creativecommons.org/publicdomain/zero/1.0/
+- "Hover vehicle idle loop" by MickBoere, Freesound 348857, http://creativecommons.org/publicdomain/zero/1.0/
+- "tractor idling" by videog, Freesound 149193, http://creativecommons.org/publicdomain/zero/1.0/
+- "Police Car Siren" by Motion_S, Freesound 188004, http://creativecommons.org/licenses/by/3.0/
+- "WM_switch_fill_to_wash_cycle_24_96_mono.wav" by higginsdj, Freesound 94290, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine 2.wav" by kaonaya, Freesound 131357, http://creativecommons.org/publicdomain/zero/1.0/
+- "washing_machine_load_water.mp3" by geodylabs, Freesound 122823, http://creativecommons.org/licenses/by/3.0/
+- "crashing.wav" by smmassuda, Freesound 136629, http://creativecommons.org/publicdomain/zero/1.0/
+- "BREAKIN.wav" by THE_bizniss, Freesound 37789, http://creativecommons.org/licenses/by/3.0/
+- "Humming Electric Sound.mp3" by jasonlee3071, Freesound 394731, http://creativecommons.org/publicdomain/zero/1.0/
+- "Steam 12" by nicStage, Freesound 197346, http://creativecommons.org/licenses/by/3.0/
+- "taking the elevator" by Tomlija, Freesound 202985, http://creativecommons.org/licenses/by/3.0/
+- "brake squeek.mp3" by soundmary, Freesound 194968, http://creativecommons.org/licenses/by/3.0/
+- "laser cutter.wav" by aerror, Freesound 328758, http://creativecommons.org/publicdomain/zero/1.0/
+- "Moving Bookshelf Activated and Moving" by IESP, Freesound 340061, http://creativecommons.org/licenses/by/3.0/
+- "nash point foghorn" by odilonmarcenaro, Freesound 234681, http://creativecommons.org/licenses/by/3.0/
+- "JetOrBoiler.wav" by shaktiman, Freesound 49310, http://creativecommons.org/licenses/by/3.0/
+- "city_street.aif" by Heigh-hoo, Freesound 67112, http://creativecommons.org/publicdomain/zero/1.0/
+- "Cars Passing.wav" by Percy Duke, Freesound 25907, http://creativecommons.org/licenses/by/3.0/
+- "Cars.wav" by Percy Duke, Freesound 25908, http://creativecommons.org/licenses/by/3.0/
+- "fireworks from a distance.wav" by Tomlija, Freesound 98843, http://creativecommons.org/licenses/by/3.0/
+- "Flimo (aboiements).wav" by Paper Jam, Freesound 94217, http://creativecommons.org/licenses/by/3.0/
+- "Outside Sound" by KeeganRichard, Freesound 328097, http://creativecommons.org/publicdomain/zero/1.0/
+- "racingcarI.wav" by Tito Lahaye, Freesound 319395, http://creativecommons.org/publicdomain/zero/1.0/
+- "racingcarIIwav.wav" by Tito Lahaye, Freesound 319396, http://creativecommons.org/publicdomain/zero/1.0/
+- "racingcar3.wav" by Tito Lahaye, Freesound 319397, http://creativecommons.org/publicdomain/zero/1.0/
+- "loud_car.wav" by alexbird, Freesound 52790, http://creativecommons.org/licenses/by/3.0/
+- "Cow Shed with Birds" by swiftoid, Freesound 182506, http://creativecommons.org/publicdomain/zero/1.0/
+- "refrigerator motor.wav" by Tomlija, Freesound 98220, http://creativecommons.org/licenses/by/3.0/
+- "Tattoo parlour.wav" by lostphosphene, Freesound 258264, http://creativecommons.org/licenses/by/3.0/
+- "ventilator.mp3" by fer_t, Freesound 100355, http://creativecommons.org/publicdomain/zero/1.0/
+- "Flimo.wav" by Paper Jam, Freesound 94218, http://creativecommons.org/licenses/by/3.0/
+- "15_Air_Compressor_On_Off.wav" by lmbubec, Freesound 118804, http://creativecommons.org/publicdomain/zero/1.0/
+- "shaving.wav" by simosco, Freesound 235559, http://creativecommons.org/publicdomain/zero/1.0/
+- "razor.wav" by SkeetMasterFunk69, Freesound 235566, http://creativecommons.org/publicdomain/zero/1.0/
+- "Blender.wav" by VSokorelos, Freesound 346170, http://creativecommons.org/publicdomain/zero/1.0/
+- "sheep sheering close .mp3" by soundmary, Freesound 196668, http://creativecommons.org/licenses/by/3.0/
+- "rosberg.wav" by Heigh-hoo, Freesound 106559, http://creativecommons.org/publicdomain/zero/1.0/
+- "mowerbird.wav" by UncleSigmund, Freesound 36928, http://creativecommons.org/publicdomain/zero/1.0/
+- "printer.wav" by jar jar vince, Freesound 186439, http://creativecommons.org/publicdomain/zero/1.0/
+- "WM_close_lid_fill_open_lid_dribble_24_96_mono.wav" by higginsdj, Freesound 94285, http://creativecommons.org/publicdomain/zero/1.0/
+- "WM_turn_on_filling_24_96_mono.wav" by higginsdj, Freesound 94291, http://creativecommons.org/publicdomain/zero/1.0/
+- "3D Printer Further - Senn K6 SD 788T.WAV" by lunchmoney, Freesound 383108, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chainsaw loop.wav" by Puniho, Freesound 112780, http://creativecommons.org/licenses/by/3.0/
+- "kobayashi_overtake.wav" by Heigh-hoo, Freesound 131237, http://creativecommons.org/publicdomain/zero/1.0/
+- "Human Male Running on Treadmill" by danehager, Freesound 235697, http://creativecommons.org/licenses/by/3.0/
+- "Dentist Drill.wav" by Cheeseheadburger, Freesound 141512, http://creativecommons.org/licenses/by/3.0/
+- "EngineFoley2.wav" by MrLindstrom, Freesound 370889, http://creativecommons.org/publicdomain/zero/1.0/
+- "Traffic_Overpass_Ext_Short.wav" by Cell31_Sound_Productions, Freesound 340170, http://creativecommons.org/licenses/by/3.0/
+- "Lip Buzzing" by ultradust, Freesound 168153, http://creativecommons.org/licenses/by/3.0/
+- "Animation Rostrum 001.WAV" by cartoonrob, Freesound 327900, http://creativecommons.org/publicdomain/zero/1.0/
+- "Handblender in a glass bowl" by madumcc, Freesound 178399, http://creativecommons.org/licenses/by/3.0/
+- "CarPass.aiff" by ahill86, Freesound 207118, http://creativecommons.org/publicdomain/zero/1.0/
+- "car pass kookaburra.wav" by crk365, Freesound 39192, http://creativecommons.org/licenses/by/3.0/
+- "washing machine" by ptrflr, Freesound 397622, http://creativecommons.org/licenses/by/3.0/
+- "Handblender.wav" by madumcc, Freesound 178493, http://creativecommons.org/licenses/by/3.0/
+- "Beko 3505 Dishwasher.wav" by emirdemirel, Freesound 416064, http://creativecommons.org/licenses/by/3.0/
+- "07_Flywheel Toy Car.wav" by 14GPanskaVitek_Martin, Freesound 420215, http://creativecommons.org/licenses/by/3.0/
+- "Barcelona traffic.wav" by marcolo91, Freesound 156063, http://creativecommons.org/publicdomain/zero/1.0/
+- "dentist_drill nasty high.wav" by jameswrowles, Freesound 248235, http://creativecommons.org/licenses/by/3.0/
+- "080623 hi-speed handpiece.wav" by BoilingSand, Freesound 55731, http://creativecommons.org/licenses/by/3.0/
+- "Airplane Cabin.wav" by Filmbrute, Freesound 223684, http://creativecommons.org/licenses/by/3.0/
+- "JosVtpMin.aif" by Heigh-hoo, Freesound 14828, http://creativecommons.org/publicdomain/zero/1.0/
+- "KimiMcl.aif" by Heigh-hoo, Freesound 14829, http://creativecommons.org/publicdomain/zero/1.0/
+- "MSchFerr.aif" by Heigh-hoo, Freesound 14830, http://creativecommons.org/publicdomain/zero/1.0/
+- "SatoBar.aif" by Heigh-hoo, Freesound 14832, http://creativecommons.org/publicdomain/zero/1.0/
+- "backstraight.aif" by Heigh-hoo, Freesound 14833, http://creativecommons.org/publicdomain/zero/1.0/
+- "City_Ambience_Cars_Night.wav" by kmyers1316, Freesound 344573, http://creativecommons.org/publicdomain/zero/1.0/
+- "chainsaw.wav" by mr101986, Freesound 94718, http://creativecommons.org/publicdomain/zero/1.0/
+- "Fast Cars Zipping By" by bcatalog, Freesound 393764, http://creativecommons.org/publicdomain/zero/1.0/
+- "drill.wav" by Nomadyag, Freesound 193059, http://creativecommons.org/publicdomain/zero/1.0/
+- "lawnmower.wav" by aerror, Freesound 350758, http://creativecommons.org/publicdomain/zero/1.0/
+- "Lawnmower" by cgoulao, Freesound 426561, http://creativecommons.org/publicdomain/zero/1.0/
+- "Operate a Mixer" by edhutschek, Freesound 215636, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric Razor Long Strokes.wav" by lmbubec, Freesound 119443, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric Razor Short Strokes.wav" by lmbubec, Freesound 119445, http://creativecommons.org/publicdomain/zero/1.0/
+- "Contact Microphone on an Electric Razor 1" by JavierZumer, Freesound 418458, http://creativecommons.org/publicdomain/zero/1.0/
+- "Steam 17" by nicStage, Freesound 197350, http://creativecommons.org/licenses/by/3.0/
+- "Yardwork.wav" by mffm, Freesound 236290, http://creativecommons.org/publicdomain/zero/1.0/
+- "lawn mower.wav" by bsumusictech, Freesound 84764, http://creativecommons.org/publicdomain/zero/1.0/
+- "car pass bassy music.aiff" by martian, Freesound 19275, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric Razor_1-2.aif" by lucaslara, Freesound 154462, http://creativecommons.org/publicdomain/zero/1.0/
+- "Church bell in Baixa-Chiado" by AliceMachado, Freesound 424821, http://creativecommons.org/publicdomain/zero/1.0/
+- "handblender1.wav" by UncleSigmund, Freesound 31632, http://creativecommons.org/publicdomain/zero/1.0/
+- "handblender2.wav" by UncleSigmund, Freesound 31633, http://creativecommons.org/publicdomain/zero/1.0/
+- "hand drier.wav" by nickrave, Freesound 265108, http://creativecommons.org/licenses/by/3.0/
+- "Two cars passing from left to right" by VlatkoBlazek, Freesound 261013, http://creativecommons.org/licenses/by/3.0/
+- "ambience_car_pass_road_city.wav" by IsaacRoman, Freesound 420826, http://creativecommons.org/licenses/by/3.0/
+- "Drag Run #1.wav" by lonemonk, Freesound 156635, http://creativecommons.org/licenses/by/3.0/
+- "RBH_Household_disposal 03.wav" by RHumphries, Freesound 1001, http://creativecommons.org/licenses/by/3.0/
+- "CarApproaching_Asphalt_leaves.aif" by kbnevel, Freesound 119827, http://creativecommons.org/publicdomain/zero/1.0/
+- "squeaky car.wav" by yottasounds, Freesound 175140, http://creativecommons.org/licenses/by/3.0/
+- "Metal Groan_Steam release.wav" by Cell31_Sound_Productions, Freesound 390188, http://creativecommons.org/licenses/by/3.0/
+- "air compressor.wav" by aerror, Freesound 328752, http://creativecommons.org/publicdomain/zero/1.0/
+- "12. Motor sin acelerar.wav" by poderarcano, Freesound 408627, http://creativecommons.org/publicdomain/zero/1.0/
+- "lawn mower idle" by rayjensen, Freesound 347226, http://creativecommons.org/licenses/by/3.0/
+- "lawn mower (from in house)" by rayjensen, Freesound 347227, http://creativecommons.org/licenses/by/3.0/
+- "shaver.wav" by loullipop, Freesound 390240, http://creativecommons.org/publicdomain/zero/1.0/
+- "traffic-construction-noise.AIF" by alienistcog, Freesound 124020, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_passing_by.wav" by 1pjladd2, Freesound 128124, http://creativecommons.org/publicdomain/zero/1.0/
+- "sewing machine.wav" by blukotek, Freesound 412820, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine.MP3" by Percy Duke, Freesound 23720, http://creativecommons.org/licenses/by/3.0/
+- "chainsaw_start.wav" by Jedo, Freesound 396463, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chainsaw_cutting trees.wav" by Jedo, Freesound 396464, http://creativecommons.org/publicdomain/zero/1.0/
+- "traffic in vilnius II.mp3" by Gvido, Freesound 58549, http://creativecommons.org/licenses/by/3.0/
+- "lawnmower.mp3" by morgantj, Freesound 60609, http://creativecommons.org/licenses/by/3.0/
+- "Cars driving on a wet road (2).MP3" by macdaddyno1, Freesound 396489, http://creativecommons.org/publicdomain/zero/1.0/
+- "Cars driving by.MP3" by macdaddyno1, Freesound 349386, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric_Razor_Buzzing_Near.wav" by bewagne, Freesound 187604, http://creativecommons.org/licenses/by/3.0/
+- "Freesound Singer SK29.july08.1of6.wav" by juskiddink, Freesound 56535, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw Start Attempt 2.wav" by lonemonk, Freesound 185576, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw First Start (On choke).wav" by lonemonk, Freesound 185578, http://creativecommons.org/licenses/by/3.0/
+- "Chainsaw Start Attempts.wav" by lonemonk, Freesound 185580, http://creativecommons.org/licenses/by/3.0/
+- "Street_traffic.wav" by xavimuse, Freesound 232686, http://creativecommons.org/publicdomain/zero/1.0/
+- "coffeegrinder.wav" by guitarguy1985, Freesound 56563, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric Motor Drone 01 (Exhaust Fan)" by Uminari, Freesound 388349, http://creativecommons.org/licenses/by/3.0/
+- "electricrazor1.mp3" by morgantj, Freesound 58630, http://creativecommons.org/licenses/by/3.0/
+- "electricrazor2.mp3" by morgantj, Freesound 58631, http://creativecommons.org/licenses/by/3.0/
+- "Washing Machine [wash cycle]" by ANARKYA, Freesound 423210, http://creativecommons.org/publicdomain/zero/1.0/
+- "printer sound.wav" by kfargo22, Freesound 81210, http://creativecommons.org/publicdomain/zero/1.0/
+- "printer-switch-on.wav" by helenacm, Freesound 232788, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ambient Street Noise Cars Passing" by jacklmurr27, Freesound 429397, http://creativecommons.org/publicdomain/zero/1.0/
+- "Washing Machine [spinning cycle]" by ANARKYA, Freesound 423267, http://creativecommons.org/publicdomain/zero/1.0/
+- "Band Saw.wav" by PapercutterJohn, Freesound 324990, http://creativecommons.org/publicdomain/zero/1.0/
+- "Electric Razor" by ahubbar1, Freesound 367999, http://creativecommons.org/publicdomain/zero/1.0/
+- "riverside traffic ambient noise.wav" by 13GPanska_Kubinova_Karolina, Freesound 378258, http://creativecommons.org/publicdomain/zero/1.0/
+- "cat doppler.wav" by valholler, Freesound 148928, http://creativecommons.org/publicdomain/zero/1.0/
+- "Shaving 1.wav" by TheLukasBanana, Freesound 417229, http://creativecommons.org/licenses/by/3.0/
+- "Electric Shaver [Loop] 1.wav" by TheLukasBanana, Freesound 417230, http://creativecommons.org/licenses/by/3.0/
+- "Food mixer motor" by LloydEvans09, Freesound 185823, http://creativecommons.org/publicdomain/zero/1.0/
+- "BikeRinging.wav" by ArnyDnD, Freesound 232963, http://creativecommons.org/publicdomain/zero/1.0/
+- "passing car.wav" by cognito perceptu, Freesound 17926, http://creativecommons.org/publicdomain/zero/1.0/
+- "Busy Intersection.wav" by dggrunzweig, Freesound 341556, http://creativecommons.org/publicdomain/zero/1.0/
+- "Sewing Machine.mp3" by Yin_Yang_Jake007, Freesound 415299, http://creativecommons.org/publicdomain/zero/1.0/
+- "PRINTER" by weyoun, Freesound 349834, http://creativecommons.org/publicdomain/zero/1.0/
+- "Printer is working.wav" by noemicp, Freesound 153239, http://creativecommons.org/publicdomain/zero/1.0/
+- "city vehicles + shout.wav" by Walter_Odington, Freesound 26275, http://creativecommons.org/publicdomain/zero/1.0/
+- "Malioboro140814.wav" by hendricbona, Freesound 245434, http://creativecommons.org/publicdomain/zero/1.0/
+- "road_spikes.aif" by Heigh-hoo, Freesound 44774, http://creativecommons.org/publicdomain/zero/1.0/
+- "serger1.WAV" by nicStage, Freesound 67323, http://creativecommons.org/licenses/by/3.0/
+- "juicer.wav" by Tomlija, Freesound 98053, http://creativecommons.org/licenses/by/3.0/
+- "car loud clip 01.wav" by metamorphmuses, Freesound 38684, http://creativecommons.org/licenses/by/3.0/
+- "car medium full 01.wav" by metamorphmuses, Freesound 38687, http://creativecommons.org/licenses/by/3.0/
+- "car medium muffler.wav" by metamorphmuses, Freesound 38688, http://creativecommons.org/licenses/by/3.0/
+- "car traffic blend 01.wav" by metamorphmuses, Freesound 38689, http://creativecommons.org/licenses/by/3.0/
+- "car traffic blend 02.wav" by metamorphmuses, Freesound 38690, http://creativecommons.org/licenses/by/3.0/
+- "Highway traffic sounds (in the background)" by caculo, Freesound 253760, http://creativecommons.org/licenses/by/3.0/
+- "15_Slehac.wav" by 13FPanska_Novotny_Stepan, Freesound 378704, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chainsaw" by forfie, Freesound 413550, http://creativecommons.org/publicdomain/zero/1.0/
+- "lawnmower_NS.wav" by roscoetoon, Freesound 26481, http://creativecommons.org/licenses/by/3.0/
+- "Fan.wav" by suzzy457, Freesound 268146, http://creativecommons.org/licenses/by/3.0/
+- "Shaving With Electric Shaver Cutting Sideburns" by DrZoom, Freesound 155513, http://creativecommons.org/licenses/by/3.0/
+- "rbh Le Mans passby 01.wav" by RHumphries, Freesound 1926, http://creativecommons.org/licenses/by/3.0/
+- "rbh Le Mans passby 02.wav" by RHumphries, Freesound 1927, http://creativecommons.org/licenses/by/3.0/
+- "rbh Le Mans passby 03.wav" by RHumphries, Freesound 1928, http://creativecommons.org/licenses/by/3.0/
+- "rbh Le Mans passby 04.wav" by RHumphries, Freesound 1929, http://creativecommons.org/licenses/by/3.0/
+- "rbh Le Mans passby 05.wav" by RHumphries, Freesound 1930, http://creativecommons.org/licenses/by/3.0/
+- "sw_Fireworks_Mortar_02.wav" by jppi_Stu, Freesound 161688, http://creativecommons.org/licenses/by/3.0/
+- "racingcarV.wav" by Tito Lahaye, Freesound 319393, http://creativecommons.org/publicdomain/zero/1.0/
+- "ocean-3.wav" by xserra, Freesound 161700, http://creativecommons.org/licenses/by/3.0/
+- "engranejes.wav" by mikerie, Freesound 393144, http://creativecommons.org/licenses/by/3.0/
+- "washing_machine.mp3" by geodylabs, Freesound 122822, http://creativecommons.org/licenses/by/3.0/
+- "Treadmill" by flunkspagnargel, Freesound 243654, http://creativecommons.org/publicdomain/zero/1.0/
+- "Old sewing machine " by sergio c, Freesound 339942, http://creativecommons.org/licenses/by/3.0/
+- "Construction Sanding Wood Sandpaper" by deleted_user_7146007, Freesound 383444, http://creativecommons.org/publicdomain/zero/1.0/
+- "car starting.wav" by cognito perceptu, Freesound 83914, http://creativecommons.org/publicdomain/zero/1.0/
+- "Air conditioner; idling_1-2.aif" by domrodrig, Freesound 119067, http://creativecommons.org/publicdomain/zero/1.0/
+- "coaster start up.aiff" by martian, Freesound 19345, http://creativecommons.org/publicdomain/zero/1.0/
+- "Drag Run #6-Tire Chirps.wav" by lonemonk, Freesound 156640, http://creativecommons.org/licenses/by/3.0/
+- "12. Motor sin acelerar.wav" by poderarcano, Freesound 408617, http://creativecommons.org/publicdomain/zero/1.0/
+- "Drag Run #2.wav" by lonemonk, Freesound 156636, http://creativecommons.org/licenses/by/3.0/
+- "trolley car B.wav" by cognito perceptu, Freesound 93344, http://creativecommons.org/publicdomain/zero/1.0/
+- "motor.wav" by lmnmrn, Freesound 197219, http://creativecommons.org/publicdomain/zero/1.0/
+- "Toyota Corolla Car Racetrack.wav" by luminadii, Freesound 336768, http://creativecommons.org/licenses/by/3.0/
+- "auto1.wav" by escortmarius, Freesound 141269, http://creativecommons.org/publicdomain/zero/1.0/
+- "Auto Interior: Start, Shift & Accelerate" by producerdan, Freesound 333320, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car motor revving.mp3" by DigPro120, Freesound 432654, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car door close, engine start" by FedeFrede, Freesound 324138, http://creativecommons.org/licenses/by/3.0/
+- "car engine revving up to 7000 rpm (Rover 216 GSi).aif" by Tomlija, Freesound 106553, http://creativecommons.org/licenses/by/3.0/
+- "carsandcrows.wav" by afterguard, Freesound 82490, http://creativecommons.org/licenses/by/3.0/
+- "sw_DeadVan_h4.flac" by jppi_Stu, Freesound 87612, http://creativecommons.org/licenses/by/3.0/
+- "Car starts in garage.wav" by fogma, Freesound 26184, http://creativecommons.org/licenses/by/3.0/
+- "ignition_crank_ingear_idle.aif" by trip2000, Freesound 52302, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Starting And Idling" by mhtaylor67, Freesound 126036, http://creativecommons.org/publicdomain/zero/1.0/
+- "1940 Fodge-Second start and die.wav" by lonemonk, Freesound 169047, http://creativecommons.org/licenses/by/3.0/
+- "1940 Fodge-Fourth and final start.wav" by lonemonk, Freesound 169048, http://creativecommons.org/licenses/by/3.0/
+- "Auston Martin Rapide Start Engine, Engine Revs & Stut Off.wav" by Paul368, Freesound 320096, http://creativecommons.org/publicdomain/zero/1.0/
+- "20131118_car engine running_ZoomH2nXY.wav" by Soundscape_Leuphana, Freesound 207483, http://creativecommons.org/publicdomain/zero/1.0/
+- "Ford Mustang Engine (1985).wav" by lmbubec, Freesound 119449, http://creativecommons.org/publicdomain/zero/1.0/
+- "Braking Car.wav" by BlackNeon1234, Freesound 348318, http://creativecommons.org/publicdomain/zero/1.0/
+- "Rally Car Idle Loop 17.wav" by debsound, Freesound 278186, http://creativecommons.org/publicdomain/zero/1.0/
+- "Rally Car Idle Loop 14.wav" by debsound, Freesound 278188, http://creativecommons.org/publicdomain/zero/1.0/
+- "traffic in vilnius I.mp3" by Gvido, Freesound 58548, http://creativecommons.org/licenses/by/3.0/
+- "Car Departing" by bone666138, Freesound 198845, http://creativecommons.org/licenses/by/3.0/
+- "t_start1.mp3" by roscoetoon, Freesound 26814, http://creativecommons.org/licenses/by/3.0/
+- "Starting a 2001 Grand Marquis.mp3" by DigPro120, Freesound 432637, http://creativecommons.org/publicdomain/zero/1.0/
+- "Starting and revving a 74 Corvette.mp3" by DigPro120, Freesound 432638, http://creativecommons.org/publicdomain/zero/1.0/
+- "car park skiding corner.wav" by martian, Freesound 178889, http://creativecommons.org/publicdomain/zero/1.0/
+- "startfail.wav" by escortmarius, Freesound 141525, http://creativecommons.org/publicdomain/zero/1.0/
+- "misstart.wav" by escortmarius, Freesound 141528, http://creativecommons.org/publicdomain/zero/1.0/
+- "startfail4.wav" by escortmarius, Freesound 141531, http://creativecommons.org/publicdomain/zero/1.0/
+- "starting.wav" by escortmarius, Freesound 141530, http://creativecommons.org/publicdomain/zero/1.0/
+- "startfail2.wav" by escortmarius, Freesound 141533, http://creativecommons.org/publicdomain/zero/1.0/
+- "starting2.wav" by escortmarius, Freesound 141534, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car Starting & Revving.mp3" by Yin_Yang_Jake007, Freesound 411881, http://creativecommons.org/publicdomain/zero/1.0/
+- "Older car start" by VlatkoBlazek, Freesound 262905, http://creativecommons.org/licenses/by/3.0/
+- "021024 car start front.wav" by metamorphmuses, Freesound 38682, http://creativecommons.org/licenses/by/3.0/
+- "021024 car start rear.wav" by metamorphmuses, Freesound 38683, http://creativecommons.org/licenses/by/3.0/
+- "Old 2001 Honda Civic Engine" by Joaofmms, Freesound 424738, http://creativecommons.org/publicdomain/zero/1.0/
+- "Chev 350 failed start.wav" by lonemonk, Freesound 123684, http://creativecommons.org/licenses/by/3.0/
+- "sfx-car-start-1.wav" by davilca, Freesound 161578, http://creativecommons.org/publicdomain/zero/1.0/
+- "ignition.wav" by ipears1, Freesound 118077, http://creativecommons.org/publicdomain/zero/1.0/
+- "ffrenada cotxe.wav" by lluiset7, Freesound 367434, http://creativecommons.org/publicdomain/zero/1.0/
+- "frenada cotxe.wav" by lluiset7, Freesound 367439, http://creativecommons.org/publicdomain/zero/1.0/
+- "Autostart_Gas_und_Schluss.mp3" by mwirth, Freesound 89944, http://creativecommons.org/licenses/by/3.0/
+- "Taxi.mp3" by signtoast, Freesound 259934, http://creativecommons.org/publicdomain/zero/1.0/
+- "driving sounds.wav" by ingsey101, Freesound 51054, http://creativecommons.org/licenses/by/3.0/
+- "Car Starting and Accelerating" by jacklmurr27, Freesound 433584, http://creativecommons.org/publicdomain/zero/1.0/
+- "starting car engine.wav" by hinzebeat, Freesound 171448, http://creativecommons.org/licenses/by/3.0/
+- "carEngineStart.wav" by davidbain, Freesound 209864, http://creativecommons.org/licenses/by/3.0/
+- "Car Not Starting" by Moondogg, Freesound 216531, http://creativecommons.org/publicdomain/zero/1.0/
+- "auto2.wav" by escortmarius, Freesound 141268, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_BackingUp_Gear_Shifting .wav" by kmyers1316, Freesound 344567, http://creativecommons.org/publicdomain/zero/1.0/
+- "Car_Starting_GearShift.wav" by kmyers1316, Freesound 344574, http://creativecommons.org/publicdomain/zero/1.0/
+- "old tractor start rev and stop.mp3" by soundmary, Freesound 194973, http://creativecommons.org/licenses/by/3.0/
+- "digger engine start and stop.mp3" by soundmary, Freesound 194950, http://creativecommons.org/licenses/by/3.0/
+- "carsandcrows.mp3" by afterguard, Freesound 82486, http://creativecommons.org/licenses/by/3.0/
+- "car medium away.wav" by metamorphmuses, Freesound 38686, http://creativecommons.org/licenses/by/3.0/
+- "Drag Run #5.wav" by lonemonk, Freesound 156639, http://creativecommons.org/licenses/by/3.0/
+- "car loud clip 02.wav" by metamorphmuses, Freesound 38685, http://creativecommons.org/licenses/by/3.0/
+- "Car drive by 01.WAV" by luminadii, Freesound 336753, http://creativecommons.org/licenses/by/3.0/
+- "Car passing by.wav" by hinzebeat, Freesound 171447, http://creativecommons.org/licenses/by/3.0/
+- "car-start.mp3" by Erdie, Freesound 21741, http://creativecommons.org/licenses/by/3.0/
+- "Distant Loud Sports Car Vroom" by Mr_KeybOred, Freesound 377148, http://creativecommons.org/publicdomain/zero/1.0/
+- "Generator.wav" by Yin_Yang_Jake007, Freesound 406110, http://creativecommons.org/publicdomain/zero/1.0/
+- "Air Compressor On Off.wav" by lmbubec, Freesound 119436, http://creativecommons.org/publicdomain/zero/1.0/
+- "Rally Car Idle Loop 05.wav" by debsound, Freesound 278189, http://creativecommons.org/publicdomain/zero/1.0/
+- "Drag Run #3.wav" by lonemonk, Freesound 156637, http://creativecommons.org/licenses/by/3.0/
+- "startfail3.wav" by escortmarius, Freesound 141532, http://creativecommons.org/publicdomain/zero/1.0/
+- "start the machine.wav" by parabolix, Freesound 71024, http://creativecommons.org/licenses/by/3.0/
+- "Cars driving on a wet road (3).MP3" by macdaddyno1, Freesound 396488, http://creativecommons.org/publicdomain/zero/1.0/
+
+If you own a recording and want it left out, open an issue at https://github.com/60-Dev-Minutes/ep006-motornote/issues
+
+ONNX Runtime Web 1.20.1, https://github.com/microsoft/onnxruntime
+MIT License
+
+Copyright (c) Microsoft Corporation
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
