@@ -1,0 +1,58 @@
+{
+ "frozen_at": "2026-12-30T05:33:25+00:00",
+ "recipe": "F-res-ema",
+ "validation": {
+  "C-res": [
+   0.8395733602082808,
+   0.815550041356493,
+   0.8319700614808875
+  ],
+  "C-ds": [
+   0.7379398815164349,
+   0.8076781698668051,
+   0.8003879155861954
+  ],
+  "F-res-ema": [
+   0.8257171414292853,
+   0.828655412782397,
+   0.8379373089693692
+  ],
+  "F-res-ema-mix": [
+   0.8247943551733091,
+   0.824884398249755,
+   0.8186728395061729
+  ],
+  "F-r18-ema-mix": [
+   0.8307106808968313,
+   0.8288780685737472,
+   0.8316239316239317
+  ]
+ },
+ "author": 0.896,
+ "runs": {
+  "bench154": [
+   "bench154-F-res-ema-s606",
+   "bench154-F-res-ema-s607",
+   "bench154-F-res-ema-s608"
+  ],
+  "bench154full": [
+   "bench154full-F-res-ema-s606",
+   "bench154full-F-res-ema-s607",
+   "bench154full-F-res-ema-s608"
+  ]
+ },
+ "checkpoints": {
+  "bench154-F-res-ema-s606": "a7d7796e2cae4cc8aaea15ceb4be8e83e62bc29a31e7b198ea4fbc63fb0b3546",
+  "bench154-F-res-ema-s607": "4a24c37e65b18fc3b935fc81b4d7252f05b61b26c83427d07801e02f3ae571a8",
+  "bench154-F-res-ema-s608": "6240bd425d99848715cd676e33af4dd165bd93ceb970196e17d741766cf646ca",
+  "bench154full-F-res-ema-s606": "8c0a58567c0111bfdb6fa4d1cdaf87c1bf78e4bebda0555b6f41261e06f7dc85",
+  "bench154full-F-res-ema-s607": "9cc77e4f1b997cb388efb7faf72383880c1074faa8dae131af9c768e5dd17d0c",
+  "bench154full-F-res-ema-s608": "5c3abe37d3d6cdeaf7e1fb692c39eaac67dead6718288e8a1f50bbbc49b32a3f"
+ },
+ "code": {
+  "bench154.py": "19674b451f13d7edcb14982a1a98f7bb2f39b9568ee8280dcd36a1f7174673af",
+  "motornote.py": "8d2809a0f276e4d0f3ecab90a8a426cacac283616fdda28c03d5c5a41521c654",
+  "models.py": "9b10276a8ca1bb6e08c98374fda929244ab1ab418998b73d53b94526916e8096",
+  "frontend.py": "9f485e17cc139eefb4b2e76f1e4e753b1266d8041bb71f25402d3b84b7d8bb1d"
+ }
+}
