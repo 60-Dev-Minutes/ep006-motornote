@@ -13,6 +13,9 @@ app/www/model/*
 app/www/vendor/*
 app/android/build/
 *.apk
+!release/*.apk
 *.idsig
 demo/*
 !demo/*.py
+!demo/MotorNote-demo.mp4
+!demo/MotorNote-short.mp4

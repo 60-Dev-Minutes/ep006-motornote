@@ -18,4 +18,5 @@ python motornote.py freeze C-res-s606; python motornote.py evaluate   # refuses 
 python benchmark.py data/manifest.csv results/baseline.csv results/candidate.csv > results/score.json
 python extra_metrics.py; python motornote.py export C-res-s606; python parity.py
 ```
-Audio (`data/`, `data_sealed/`), checkpoints (`runs/`) and ONNX weights stay local and are git-ignored. The demo APK, which contains the app's two models, is on the [`apk` branch](https://github.com/60-Dev-Minutes/ep006-motornote/tree/apk) for non-commercial use.
+Audio (`data/`, `data_sealed/`), checkpoints (`runs/`) and ONNX weights stay local and are git-ignored. The demo APK, which contains the app's two models, is in [release v0.1](https://github.com/60-Dev-Minutes/ep006-motornote/releases/tag/v0.1) and `release/` for non-commercial use.
+Demo videos: [full](demo/MotorNote-demo.mp4), [vertical](demo/MotorNote-short.mp4).
