@@ -8,3 +8,4 @@ __pycache__/
 EP006-MotorNote-GPU.zip
 data_sealed/
 *.onnx
+external/
